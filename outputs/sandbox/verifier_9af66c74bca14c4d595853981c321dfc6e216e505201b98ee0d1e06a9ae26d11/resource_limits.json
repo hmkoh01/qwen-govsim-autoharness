@@ -1,0 +1,10 @@
+{
+  "kind": "windows_job",
+  "enforced": true,
+  "detail": "KILL_ON_JOB_CLOSE|PROCESS_MEMORY|PROCESS_TIME",
+  "memory_limit_mb": 256,
+  "cpu_limit_seconds": 30,
+  "wall_timeout_ms": 250,
+  "network_enforcement": "static validator plus restricted imports; no OS firewall modification",
+  "process_creation_enforcement": "APIs absent from restricted runtime"
+}

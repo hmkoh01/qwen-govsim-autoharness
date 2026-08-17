@@ -1,0 +1,4 @@
+profile: full
+max_rounds: 12
+max_concurrency: 1
+split: train

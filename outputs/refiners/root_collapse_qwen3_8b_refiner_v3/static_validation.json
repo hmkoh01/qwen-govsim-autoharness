@@ -1,0 +1,16 @@
+{
+  "passed": false,
+  "errors": [
+    {
+      "code": "PROSE_OUTSIDE_CODE",
+      "message": "empty Refiner final content",
+      "line": null,
+      "column": null
+    }
+  ],
+  "source_chars": 0,
+  "ast_nodes": 0,
+  "functions": 0,
+  "imports": [],
+  "context_keys_used": []
+}

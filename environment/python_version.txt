@@ -1,0 +1,4 @@
+Python 3.11.9
+pip 24.0
+Virtual environment: workspace .venv
+System Python retained: Python 3.14.7 / pip 26.2.1

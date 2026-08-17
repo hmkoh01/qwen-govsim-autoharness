@@ -1,0 +1,28 @@
+{
+  "passed": false,
+  "errors": [
+    {
+      "code": "FORBIDDEN_TOP_LEVEL",
+      "message": "top-level executable/state is forbidden",
+      "line": 1,
+      "column": 0
+    },
+    {
+      "code": "MISSING_VERIFY",
+      "message": "exactly one verify function is required",
+      "line": null,
+      "column": null
+    },
+    {
+      "code": "FORBIDDEN_TOP_LEVEL",
+      "message": "classes are forbidden",
+      "line": 1,
+      "column": 0
+    }
+  ],
+  "source_chars": 748,
+  "ast_nodes": 105,
+  "functions": 0,
+  "imports": [],
+  "context_keys_used": []
+}

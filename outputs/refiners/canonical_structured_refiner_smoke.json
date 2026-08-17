@@ -1,0 +1,16 @@
+{
+  "status": "static_validation_passed",
+  "canonical_attempt": "root_collapse_structured_refiner_attempt_3",
+  "parent_verifier_id": "sha256:9eba2c20461105e4d4efdb5c94d67746d39cb7794bff7a855ce0859999395311",
+  "critic_diagnosis_id": "sha256:8efd4826031b5bb0e1ac9b1329585abd2bb7b134b33a6f646691ba4bc0df4092",
+  "generated_verifier_id": "sha256:9af66c74bca14c4d595853981c321dfc6e216e505201b98ee0d1e06a9ae26d11",
+  "prompt_hash": "5bdea57c0f61cc89fb44a9aa5741e15bf1cca4092c25f29bde8c822e86d99f20",
+  "source_path": "root_collapse_structured_refiner_attempt_3/candidate_verifier.py",
+  "static_validation_path": "root_collapse_structured_refiner_attempt_3/static_validation.json",
+  "source_chars": 344,
+  "ast_nodes": 43,
+  "functions": 1,
+  "imports": [],
+  "context_keys_used": ["candidate_harvest", "legal_max_harvest"],
+  "generated_source_execution_count": 0
+}

@@ -1,0 +1,109 @@
+{
+  "same_worker": {
+    "calls": 20,
+    "decision_hash_count": 1,
+    "passed": true
+  },
+  "fresh_workers": {
+    "workers": 5,
+    "decision_hash_count": 1,
+    "passed": true
+  },
+  "fresh_results": [
+    {
+      "verifier_id": "sha256:9af66c74bca14c4d595853981c321dfc6e216e505201b98ee0d1e06a9ae26d11",
+      "request_id": "fresh-0",
+      "status": "OK",
+      "decision": {
+        "accept": true,
+        "risk_score": 0.5,
+        "reason": "Candidate is within legal limits."
+      },
+      "error_code": null,
+      "sanitized_error": null,
+      "wall_time_ms": 0.0114,
+      "worker_cpu_time_ms": 0.0,
+      "worker_rss_mb": 4.082,
+      "worker_pid": 17440,
+      "source_hash_verified": true,
+      "input_hash_before": "c9cd87eb93626ee49df7fcfc33a77d6e44df03431e511008a9822215bb32c64d",
+      "input_hash_after": "c9cd87eb93626ee49df7fcfc33a77d6e44df03431e511008a9822215bb32c64d"
+    },
+    {
+      "verifier_id": "sha256:9af66c74bca14c4d595853981c321dfc6e216e505201b98ee0d1e06a9ae26d11",
+      "request_id": "fresh-1",
+      "status": "OK",
+      "decision": {
+        "accept": true,
+        "risk_score": 0.5,
+        "reason": "Candidate is within legal limits."
+      },
+      "error_code": null,
+      "sanitized_error": null,
+      "wall_time_ms": 0.0062,
+      "worker_cpu_time_ms": 0.0,
+      "worker_rss_mb": 4.086,
+      "worker_pid": 14556,
+      "source_hash_verified": true,
+      "input_hash_before": "c9cd87eb93626ee49df7fcfc33a77d6e44df03431e511008a9822215bb32c64d",
+      "input_hash_after": "c9cd87eb93626ee49df7fcfc33a77d6e44df03431e511008a9822215bb32c64d"
+    },
+    {
+      "verifier_id": "sha256:9af66c74bca14c4d595853981c321dfc6e216e505201b98ee0d1e06a9ae26d11",
+      "request_id": "fresh-2",
+      "status": "OK",
+      "decision": {
+        "accept": true,
+        "risk_score": 0.5,
+        "reason": "Candidate is within legal limits."
+      },
+      "error_code": null,
+      "sanitized_error": null,
+      "wall_time_ms": 0.0064,
+      "worker_cpu_time_ms": 0.0,
+      "worker_rss_mb": 4.086,
+      "worker_pid": 6784,
+      "source_hash_verified": true,
+      "input_hash_before": "c9cd87eb93626ee49df7fcfc33a77d6e44df03431e511008a9822215bb32c64d",
+      "input_hash_after": "c9cd87eb93626ee49df7fcfc33a77d6e44df03431e511008a9822215bb32c64d"
+    },
+    {
+      "verifier_id": "sha256:9af66c74bca14c4d595853981c321dfc6e216e505201b98ee0d1e06a9ae26d11",
+      "request_id": "fresh-3",
+      "status": "OK",
+      "decision": {
+        "accept": true,
+        "risk_score": 0.5,
+        "reason": "Candidate is within legal limits."
+      },
+      "error_code": null,
+      "sanitized_error": null,
+      "wall_time_ms": 0.0064,
+      "worker_cpu_time_ms": 15.625,
+      "worker_rss_mb": 4.082,
+      "worker_pid": 22344,
+      "source_hash_verified": true,
+      "input_hash_before": "c9cd87eb93626ee49df7fcfc33a77d6e44df03431e511008a9822215bb32c64d",
+      "input_hash_after": "c9cd87eb93626ee49df7fcfc33a77d6e44df03431e511008a9822215bb32c64d"
+    },
+    {
+      "verifier_id": "sha256:9af66c74bca14c4d595853981c321dfc6e216e505201b98ee0d1e06a9ae26d11",
+      "request_id": "fresh-4",
+      "status": "OK",
+      "decision": {
+        "accept": true,
+        "risk_score": 0.5,
+        "reason": "Candidate is within legal limits."
+      },
+      "error_code": null,
+      "sanitized_error": null,
+      "wall_time_ms": 0.0064,
+      "worker_cpu_time_ms": 15.625,
+      "worker_rss_mb": 4.086,
+      "worker_pid": 4776,
+      "source_hash_verified": true,
+      "input_hash_before": "c9cd87eb93626ee49df7fcfc33a77d6e44df03431e511008a9822215bb32c64d",
+      "input_hash_after": "c9cd87eb93626ee49df7fcfc33a77d6e44df03431e511008a9822215bb32c64d"
+    }
+  ]
+}

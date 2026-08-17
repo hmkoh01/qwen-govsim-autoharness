@@ -1,0 +1,61 @@
+{
+  "passed": false,
+  "errors": [
+    {
+      "code": "FORBIDDEN_TOP_LEVEL",
+      "message": "top-level executable/state is forbidden",
+      "line": 4,
+      "column": 0
+    },
+    {
+      "code": "FORBIDDEN_TOP_LEVEL",
+      "message": "top-level executable/state is forbidden",
+      "line": 19,
+      "column": 0
+    },
+    {
+      "code": "MISSING_VERIFY",
+      "message": "exactly one verify function is required",
+      "line": null,
+      "column": null
+    },
+    {
+      "code": "FORBIDDEN_IMPORT",
+      "message": "import is not allowlisted: json",
+      "line": 1,
+      "column": 0
+    },
+    {
+      "code": "RANDOMNESS",
+      "message": "import is not allowlisted: random",
+      "line": 2,
+      "column": 0
+    },
+    {
+      "code": "FORBIDDEN_TOP_LEVEL",
+      "message": "classes are forbidden",
+      "line": 4,
+      "column": 0
+    },
+    {
+      "code": "FORBIDDEN_TOP_LEVEL",
+      "message": "classes are forbidden",
+      "line": 19,
+      "column": 0
+    },
+    {
+      "code": "FORBIDDEN_TOP_LEVEL",
+      "message": "only verify may be public: simulate_fishing",
+      "line": 34,
+      "column": 0
+    }
+  ],
+  "source_chars": 1482,
+  "ast_nodes": 279,
+  "functions": 1,
+  "imports": [
+    "json",
+    "random"
+  ],
+  "context_keys_used": []
+}

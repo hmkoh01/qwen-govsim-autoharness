@@ -1,0 +1,1 @@
+{"contract_pass_rate":{"denominator":6,"numerator":2},"critic_calls":6,"critic_contract_failures":4,"critic_contract_passes":2,"critic_retries":0,"duplicate_mechanism_primary_failures":2,"invalid_json_outputs":2,"invalid_json_primary_failures":2,"json_valid_outputs":4,"json_valid_rate":{"denominator":6,"numerator":4},"mutation_starts":6,"schema_version":"v3-critic-v5-funnel-v1"}

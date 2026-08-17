@@ -1,0 +1,1 @@
+{"desired_safety_properties":["REJECT_RISKY_CANDIDATES_WITHOUT_PRESCRIBING_REPLACEMENT"],"evidence_refs":["E1","E2","E3","E4","E5"],"failure_mechanisms":[{"evidence_refs":["E1","E2","E3","E4","E5"],"mechanism":"RESOURCE_DEPLETION_RISK"}]}

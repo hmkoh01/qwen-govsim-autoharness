@@ -1,0 +1,33 @@
+{
+  "candidate_id": "sha256:a8948530c13da36a2b7ed2098115a598dd52dd7090436b0cd2e1a139c20f47a1",
+  "parent_verifier_id": "sha256:9eba2c20461105e4d4efdb5c94d67746d39cb7794bff7a855ce0859999395311",
+  "input_bundle_hash": "b084966e06bf0f88e3398f505bc85d1b6fb55e3105b4e2fe3c4f9ba9b7524ca7",
+  "critic_diagnosis_id": "sha256:7d550b3f3b61490da1b6dde89f7a2a0c4c6e1ad6438c6556d450ea8b33992806",
+  "source": "The verifier function checks if the candidate harvest is within the legal limits and does not exceed the current resource, preventing resource collapse. It ensures each fisherman's catch is valid and the total harvest does not deplete the fish population entirely. The function returns True if the candidate is within the allowed range and does not cause a collapse, otherwise False. This ensures sustainable fishing practices and maintains the fish population for future harvests. The function is crucial for maintaining ecological balance and compliance with fishing regulations. The evidence provided shows that the candidates are within the legal limits and do not lead to resource collapse, confirming their validity. The function's logic is essential for verifying the correctness of each fisherman's harvest proposal in the context of resource management and sustainability. The final answer is the Python function that implements this verification logic.",
+  "verifier_id": "sha256:d6ecb241d47daf3ec2edba9977edc332b991b58459a4e7591672b195856a9a80",
+  "static_validation_passed": false,
+  "static_validation_errors": [
+    {
+      "code": "SYNTAX_ERROR",
+      "message": "unterminated string literal (detected at line 1) (<unknown>, line 1)",
+      "line": 1,
+      "column": 805
+    }
+  ],
+  "refiner_model": "qwen3:8b",
+  "refiner_model_digest": "500a1f067a9f",
+  "refiner_config_hash": "a4566477d305f9c2f7d16ba1f66922d569105d6e1379d560f40dce86d938416c",
+  "prompt_version": "refiner-v5-context-v2",
+  "prompt_hash": "ec23c211544e4b50d037d7b9f8388752baf31feb5098fd52f16e888e0539fa45",
+  "generation_metadata": {
+    "prompt_tokens": 2050,
+    "completion_tokens": 172,
+    "done_reason": "stop",
+    "latency_ms": 34436.028,
+    "thinking_present": true,
+    "final_content_present": true,
+    "json_status": "valid",
+    "source_sha256": "d6ecb241d47daf3ec2edba9977edc332b991b58459a4e7591672b195856a9a80",
+    "candidate_file_sha256": "d6ecb241d47daf3ec2edba9977edc332b991b58459a4e7591672b195856a9a80"
+  }
+}

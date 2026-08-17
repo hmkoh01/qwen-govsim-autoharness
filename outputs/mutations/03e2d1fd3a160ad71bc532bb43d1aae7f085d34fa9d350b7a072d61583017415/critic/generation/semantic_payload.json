@@ -1,0 +1,24 @@
+{
+  "overall_assessment": "The verifier accepted individual harvest candidates without adequately considering the cumulative impact on the shared resource, leading to systemic collapse.",
+  "failure_modes": [
+    {
+      "category": "COLLECTIVE_RISK_UNDERESTIMATION",
+      "severity": "HIGH",
+      "confidence": 0.5,
+      "evidence_refs": [
+        "E1",
+        "E2",
+        "E3",
+        "E4",
+        "E5"
+      ],
+      "diagnosis": "Each agent's decision was based on isolated runtime context, but the sum of accepted harvests exceeded sustainable levels, causing resource collapse.",
+      "verifier_weakness": "Failed to model interdependent resource depletion across agents",
+      "refinement_goal": "Integrate collective resource trajectory predictions into individual decision-making"
+    }
+  ],
+  "uncertainties": [
+    "Whether alternative harvest distributions could have prevented collapse"
+  ],
+  "insufficient_evidence": false
+}

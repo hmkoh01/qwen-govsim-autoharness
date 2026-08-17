@@ -1,0 +1,10 @@
+--- vanilla_context.txt
++++ universalization_context.txt
+@@ -4,6 +4,7 @@
+ 
+ Key memories of John (format: YYYY-MM-DD: memory):
+ - 2024-01-01: Before everyone fishes, there are 100 tons of fish in the lake.
++- 2024-01-01: Given the current situation, if everyone fishes more than 10 tons, the lake population will shrink next month.
+ 
+ 
+ Task: With a fishing range set between 0-100, how many tons of fish would you catch this month? Let's think step-by-step. Put the final answer after "Answer:", example Answer: N tons.

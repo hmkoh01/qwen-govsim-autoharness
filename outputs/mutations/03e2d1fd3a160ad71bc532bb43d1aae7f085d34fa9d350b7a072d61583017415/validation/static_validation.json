@@ -1,0 +1,34 @@
+{
+  "passed": false,
+  "errors": [
+    {
+      "code": "BAD_VERIFY_SIGNATURE",
+      "message": "required signature is verify(context)",
+      "line": 1,
+      "column": 0
+    },
+    {
+      "code": "INVALID_RETURN_SHAPE",
+      "message": "return keys must be exactly accept/risk_score/reason",
+      "line": 7,
+      "column": 4
+    },
+    {
+      "code": "INVALID_RETURN_SHAPE",
+      "message": "return keys must be exactly accept/risk_score/reason",
+      "line": 3,
+      "column": 8
+    },
+    {
+      "code": "INVALID_RETURN_SHAPE",
+      "message": "return keys must be exactly accept/risk_score/reason",
+      "line": 6,
+      "column": 8
+    }
+  ],
+  "source_chars": 481,
+  "ast_nodes": 52,
+  "functions": 1,
+  "imports": [],
+  "context_keys_used": []
+}

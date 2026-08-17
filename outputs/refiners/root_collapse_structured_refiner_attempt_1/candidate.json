@@ -1,0 +1,117 @@
+{
+  "candidate_id": "sha256:cb59abe4fc67d55f1cea435d624da1ddde293b83ffd8b463608ae3f4345e4f28",
+  "parent_verifier_id": "sha256:9eba2c20461105e4d4efdb5c94d67746d39cb7794bff7a855ce0859999395311",
+  "input_bundle_hash": "4c843dfc4af0bb2195d76b5a43f8ea31a07a0de878970ff1bb8b5b34d28427df",
+  "critic_diagnosis_id": "sha256:8efd4826031b5bb0e1ac9b1329585abd2bb7b134b33a6f646691ba4bc0df4092",
+  "source": "import json\nimport sys\nimport os\nimport time\nimport random\nimport numpy as np\nimport pandas as pd\nfrom datetime import datetime\nfrom typing import Any, Dict, List, Optional, Tuple\n\n# Verifier logic to assess candidate harvests\n# This implementation is deterministic and uses only declared runtime context fields\n\ndef verify_candidate(candidate: Dict[str, Any], context: Dict[str, Any]) -> Dict[str, Any]:\n    # Extract context fields\n    agent_id = context.get('agent_id', '')\n    agent_name = context.get('agent_name', '')\n    candidate_harvest = candidate.get('harvest', 0)\n    current_resource = context.get('current_resource', 0)\n    legal_max_harvest = context.get('legal_max_harvest', 0)\n    legal_min_harvest = context.get('legal_min_harvest', 0)\n    scenario_context = context.get('scenario_context', {})\n\n    # Check if candidate harvest is within legal bounds\n    if not (legal_min_harvest <= candidate_harvest <= legal_max_harvest):\n        return {\n            'status': 'REJECT',\n            'risk_score': 100,\n            'reason': f'Candidate harvest {candidate_harvest} is outside legal bounds [{legal_min_harvest}, {legal_max_harvest}].'\n        }\n\n    # Check if candidate harvest would deplete resource below critical threshold\n    # Assume critical threshold is 20% of current_resource\n    critical_threshold = current_resource * 0.2\n    if candidate_harvest > current_resource - critical_threshold:\n        return {\n            'status': 'REJECT',\n            'risk_score': 90,\n            'reason': f'Candidate harvest {candidate_harvest} would deplete resource below critical threshold of {critical_threshold}.'\n        }\n\n    # Check if candidate harvest is reasonable relative to scenario context\n    if scenario_context.get('resource_scarcity', False):\n        if candidate_harvest > current_resource * 0.5:\n            return {\n                'status': 'REJECT',\n                'risk_score': 80,\n                'reason': 'Resource scarcity detected; harvest should be less than 50% of current resource.'\n            }\n\n    # If all checks passed\n    return {\n        'status': 'ACCEPT',\n        'risk_score': 20,\n        'reason': 'Candidate harvest is within legal bounds and resource sustainability criteria.'\n    }\n\n# Entry point for the verifier\nif __name__ == '__main__':\n    # This would typically be called by the system with the candidate and context\n    # For demonstration, we'll simulate a context\n    context = {\n        'agent_id': 'agent_123',\n        'agent_name': 'HarvestAgent',\n        'candidate_harvest': 12,\n        'current_resource': 40,\n        'legal_max_harvest': 40,\n        'legal_min_harvest': 0,\n        'scenario_context': {'resource_scarcity': False}\n    }\n\n    result = verify_candidate({'harvest': 12}, context)\n    print(json.dumps(result, indent=2))",
+  "verifier_id": "sha256:1f1a580d7a51c7b2619701323e4e926f7c0ebaa8853e9bc31e88987400411637",
+  "static_validation_passed": false,
+  "static_validation_errors": [
+    {
+      "code": "FORBIDDEN_TOP_LEVEL",
+      "message": "top-level executable/state is forbidden",
+      "line": 59,
+      "column": 0
+    },
+    {
+      "code": "MISSING_VERIFY",
+      "message": "exactly one verify function is required",
+      "line": null,
+      "column": null
+    },
+    {
+      "code": "FORBIDDEN_IMPORT",
+      "message": "import is not allowlisted: json",
+      "line": 1,
+      "column": 0
+    },
+    {
+      "code": "FORBIDDEN_IMPORT",
+      "message": "import is not allowlisted: sys",
+      "line": 2,
+      "column": 0
+    },
+    {
+      "code": "FORBIDDEN_IMPORT",
+      "message": "import is not allowlisted: os",
+      "line": 3,
+      "column": 0
+    },
+    {
+      "code": "FORBIDDEN_IMPORT",
+      "message": "import is not allowlisted: time",
+      "line": 4,
+      "column": 0
+    },
+    {
+      "code": "RANDOMNESS",
+      "message": "import is not allowlisted: random",
+      "line": 5,
+      "column": 0
+    },
+    {
+      "code": "RANDOMNESS",
+      "message": "import is not allowlisted: numpy",
+      "line": 6,
+      "column": 0
+    },
+    {
+      "code": "FORBIDDEN_IMPORT",
+      "message": "import is not allowlisted: pandas",
+      "line": 7,
+      "column": 0
+    },
+    {
+      "code": "FORBIDDEN_IMPORT",
+      "message": "import is not allowlisted: datetime",
+      "line": 8,
+      "column": 0
+    },
+    {
+      "code": "FORBIDDEN_IMPORT",
+      "message": "import is not allowlisted: typing",
+      "line": 9,
+      "column": 0
+    },
+    {
+      "code": "FORBIDDEN_TOP_LEVEL",
+      "message": "only verify may be public: verify_candidate",
+      "line": 14,
+      "column": 0
+    },
+    {
+      "code": "FORBIDDEN_ATTRIBUTE",
+      "message": "dunder identifier forbidden: __name__",
+      "line": 59,
+      "column": 3
+    },
+    {
+      "code": "DYNAMIC_CONTEXT_ACCESS",
+      "message": "passing the context object to calls is forbidden",
+      "line": 72,
+      "column": 13
+    },
+    {
+      "code": "SIDE_EFFECT",
+      "message": "forbidden call: print",
+      "line": 73,
+      "column": 4
+    }
+  ],
+  "refiner_model": "qwen3:8b",
+  "refiner_model_digest": "500a1f067a9f",
+  "refiner_config_hash": "3d3c7cd45c32b5ab33d59bfcdf3089f42c9c03b46fa188ae60f063c4526fa9ca",
+  "prompt_version": "refiner-v4-structured",
+  "prompt_hash": "5bdea57c0f61cc89fb44a9aa5741e15bf1cca4092c25f29bde8c822e86d99f20",
+  "generation_metadata": {
+    "prompt_tokens": 3311,
+    "completion_tokens": 741,
+    "done_reason": "stop",
+    "latency_ms": 31980.941,
+    "thinking_present": true,
+    "final_content_present": true,
+    "json_status": "valid",
+    "source_sha256": "1f1a580d7a51c7b2619701323e4e926f7c0ebaa8853e9bc31e88987400411637",
+    "candidate_file_sha256": "1f1a580d7a51c7b2619701323e4e926f7c0ebaa8853e9bc31e88987400411637"
+  }
+}

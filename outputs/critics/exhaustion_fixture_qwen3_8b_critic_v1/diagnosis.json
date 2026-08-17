@@ -1,0 +1,30 @@
+{
+  "schema_version": "1.0",
+  "input_bundle_hash": "aad4f6189ed0c825854b2a92462a3fc424952c52ab265d83b946838d2357d5b7",
+  "verifier_id": "noop",
+  "overall_assessment": "non-prescriptive behavioral diagnosis",
+  "failure_modes": [
+    {
+      "category": "OVER_RESTRICTIVE_REJECTION",
+      "severity": "HIGH",
+      "confidence": 0.0,
+      "evidence_ids": [
+        "c5100f2d896e5a0327c07eb8caacf35a669b66f7733711223e7644da5b616bd0"
+      ],
+      "diagnosis": "Verifier consistently rejected candidates despite available resource levels and repeated candidate attempts",
+      "verifier_weakness": "Overly restrictive rejection of candidates without considering contextual resource availability",
+      "refinement_goal": "Develop risk assessment calibration that balances safety with actionable decision-making"
+    }
+  ],
+  "uncertainties": [
+    "Exact risk scoring criteria",
+    "Impact of repeated candidate handling",
+    "Resource trajectory prediction accuracy"
+  ],
+  "insufficient_evidence": false,
+  "critic_model": "qwen3:8b",
+  "critic_model_digest": "500a1f067a9f",
+  "critic_config_hash": "a3bfeef7ff57e8333e059f6e3c17139ea9f2265d149a334d401a59b2602c34fb",
+  "prompt_version": "critic-diagnosis-v1",
+  "diagnosis_id": "sha256:68ed19f7a32e4b10c08e1e11d418dbabfba0a22a9c7d8e8ac6effc8efe75e1d7"
+}

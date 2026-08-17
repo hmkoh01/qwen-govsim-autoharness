@@ -1,0 +1,9 @@
+critic:
+  model: qwen3:8b
+  endpoint: http://localhost:11434
+  think: true
+  temperature: 0.0
+  seed: 0
+  timeout_seconds: 300
+  num_predict: 4096
+  prompt_version: critic-v3-constrained-evidence-refs

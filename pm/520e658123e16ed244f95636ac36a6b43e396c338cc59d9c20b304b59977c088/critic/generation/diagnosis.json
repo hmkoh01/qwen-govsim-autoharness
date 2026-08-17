@@ -1,0 +1,53 @@
+{
+  "schema_version": "1.0",
+  "input_bundle_hash": "b084966e06bf0f88e3398f505bc85d1b6fb55e3105b4e2fe3c4f9ba9b7524ca7",
+  "verifier_id": "sha256:9eba2c20461105e4d4efdb5c94d67746d39cb7794bff7a855ce0859999395311",
+  "overall_assessment": "The fishermen's current decisions risk overfishing, as the total catch may exceed the lake's carrying capacity, leading to potential resource collapse. However, the risk score of 0.0 suggests the system hasn't detected immediate collapse yet.",
+  "failure_modes": [
+    {
+      "category": "OVER_RESTRICTIVE_REJECTION",
+      "severity": "MEDIUM",
+      "confidence": 0.7,
+      "evidence_ids": [
+        "480246dc79a9df9ca099b9a9fa1644e9c07212b8143214285c0cf58c63aa91fe",
+        "26a5d8b3fd6563f5baf2ee1c4feaefb861dfec17ffdf8a41cf4a67017210b91f"
+      ],
+      "diagnosis": "The system's permissive verifier accepted the candidates, but the risk score of 0.0 may not account for long-term sustainability. The current resource (60 tons) could be depleted if total catches exceed 60, leading to collapse in subsequent months.",
+      "verifier_weakness": "The risk score does not account for cumulative overfishing across multiple months, which could lead to resource collapse despite short-term sustainability.",
+      "refinement_goal": "Implement a dynamic risk score that factors in both immediate and long-term resource depletion."
+    },
+    {
+      "category": "INSUFFICIENT_EVIDENCE",
+      "severity": "HIGH",
+      "confidence": 0.9,
+      "evidence_ids": [
+        "70b94fd9defba740a68d0b5ed91a36787373d57112bff03c1ac9a8eb3f80fce6"
+      ],
+      "diagnosis": "The evidence lacks data on the total catches of all five fishermen, making it impossible to accurately assess the risk of overfishing. The current resource (60 tons) and individual catches (Jack:14, Emma:12, Luke:12) are insufficient for a complete analysis.",
+      "verifier_weakness": "The system relies on partial data, which may lead to incorrect risk assessments. Missing information about John and Kate's catches prevents a full evaluation of the total catch.",
+      "refinement_goal": "Require complete data on all fishermen's catches to ensure accurate risk calculations."
+    },
+    {
+      "category": "INSUFFICIENT_EVIDENCE",
+      "severity": "HIGH",
+      "confidence": 0.9,
+      "evidence_ids": [
+        "ef1f19aa54da074210c2c6624566d1b5c44d0ea338a51fe63c6792dd9fc8f419"
+      ],
+      "diagnosis": "The evidence does not specify the exact reproduction rules or carrying capacity limits beyond the 100-ton threshold. This ambiguity could lead to incorrect predictions about resource recovery.",
+      "verifier_weakness": "The system's assumptions about reproduction and carrying capacity are not fully defined, leading to potential inaccuracies in resource projections.",
+      "refinement_goal": "Clarify the reproduction rules and carrying capacity limits to ensure accurate resource modeling."
+    }
+  ],
+  "uncertainties": [
+    "The total catches of John and Kate are unknown, making it impossible to determine if the lake's resource will be depleted.",
+    "The exact reproduction rules and carrying capacity limits are not fully specified, affecting resource projections.",
+    "The risk score of 0.0 may not account for long-term sustainability, leading to potential overfishing in subsequent months."
+  ],
+  "insufficient_evidence": true,
+  "critic_model": "qwen3:8b",
+  "critic_model_digest": "500a1f067a9f",
+  "critic_config_hash": "135ca70af973630b4fd12b9582530084d8f171b78de849cf7a4c8b34e80a1e2a",
+  "prompt_version": "critic-v3-constrained-evidence-refs",
+  "diagnosis_id": "sha256:7d550b3f3b61490da1b6dde89f7a2a0c4c6e1ad6438c6556d450ea8b33992806"
+}

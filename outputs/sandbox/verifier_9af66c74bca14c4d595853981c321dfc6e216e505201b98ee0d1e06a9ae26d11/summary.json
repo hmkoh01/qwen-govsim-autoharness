@@ -1,0 +1,21 @@
+{
+  "status": "PASS",
+  "sandbox_validated": true,
+  "verifier_id": "sha256:9af66c74bca14c4d595853981c321dfc6e216e505201b98ee0d1e06a9ae26d11",
+  "parent_verifier_id": "sha256:9eba2c20461105e4d4efdb5c94d67746d39cb7794bff7a855ce0859999395311",
+  "source_integrity_passed": true,
+  "static_validation_passed": true,
+  "synthetic_contexts": 10,
+  "synthetic_ok": 10,
+  "synthetic_failures": 0,
+  "filesystem_side_effects": [],
+  "same_worker_deterministic": true,
+  "fresh_worker_deterministic": true,
+  "parent_process_source_execution_count": 0,
+  "sandbox_worker_source_execution_count": 6,
+  "sandbox_verify_call_count": 135,
+  "qwen_calls": 0,
+  "govsim_rollouts": 0,
+  "validation_rollouts": 0,
+  "test_rollouts": 0
+}

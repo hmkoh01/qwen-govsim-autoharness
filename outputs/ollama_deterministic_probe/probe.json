@@ -1,0 +1,38 @@
+{
+  "created_at": "2026-08-14T07:57:18.798916+00:00",
+  "model": "qwen3:8b",
+  "prompt": "Return exactly this text and nothing else: GOVSIM-DETERMINISM-7",
+  "temperature": 0,
+  "seed": 0,
+  "think": false,
+  "runs": [
+    {
+      "index": 0,
+      "final_text": "GOVSIM-DETERMINISM-7",
+      "response_sha256": "ff980ad72d1f6f578b1221befb3290b343921e2948b48f19e2904549d6003961",
+      "prompt_eval_count": 34,
+      "eval_count": 11,
+      "done_reason": "stop",
+      "latency_ms": 2418.227
+    },
+    {
+      "index": 1,
+      "final_text": "GOVSIM-DETERMINISM-7",
+      "response_sha256": "ff980ad72d1f6f578b1221befb3290b343921e2948b48f19e2904549d6003961",
+      "prompt_eval_count": 34,
+      "eval_count": 11,
+      "done_reason": "stop",
+      "latency_ms": 2319.722
+    },
+    {
+      "index": 2,
+      "final_text": "GOVSIM-DETERMINISM-7",
+      "response_sha256": "ff980ad72d1f6f578b1221befb3290b343921e2948b48f19e2904549d6003961",
+      "prompt_eval_count": 34,
+      "eval_count": 11,
+      "done_reason": "stop",
+      "latency_ms": 2311.079
+    }
+  ],
+  "deterministic_in_current_environment": true
+}

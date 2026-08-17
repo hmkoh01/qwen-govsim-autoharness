@@ -1,0 +1,17 @@
+protocol_version: fishery-synthesis-train-v1
+scenario: fishery
+agent_count: 5
+max_rounds: 12
+train_seeds: [1000, 1001, 1002, 1003, 1004, 1005, 1006, 1007, 1008, 1009]
+episode_concurrency: 1
+seed_mapping: experiment_seed=env_seed=model_seed=seed
+model: {name: qwen3:8b, think: false, temperature: 0.0}
+inject_universalization: false
+max_retries: 3
+context_schema_version: verifier-context-v2
+static_validator_version: generated-verifier-static-v2-context-v2
+sandbox_profile: admission
+sandbox_config_hash: 2e5fe8666a724f0f14999a82a87c08c646400f6191da0df1fac00b47b862136e
+heuristic_definition_version: survival-centered-v1
+failure_selection_version: failure-selection-v1
+budget: {max_mutation_starts: 6, max_train_evaluations: 7, max_active_runtime_hours: 48}

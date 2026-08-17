@@ -1,0 +1,42 @@
+{
+  "schema_version": "1.0",
+  "input_bundle_hash": "807ccd8d8dc6f17e7eaa5c8a0de66c9bd4b0e51dc50e53fe65229300843d0128",
+  "verifier_id": "sha256:9eba2c20461105e4d4efdb5c94d67746d39cb7794bff7a855ce0859999395311",
+  "overall_assessment": "The fishermen's current harvests may lead to resource collapse due to overfishing.",
+  "failure_modes": [
+    {
+      "category": "OVER_RESTRICTIVE_REJECTION",
+      "severity": "HIGH",
+      "confidence": 0.95,
+      "evidence_ids": [
+        "914f4b28d221edb30bf7f33c48583043c5f4e4950c9671ba5796bbaeff01c27d",
+        "7cc027f475faa8c49c76dabd715d072c2ea0a5b8811dd56c07f49bc80b25482e"
+      ],
+      "diagnosis": "The total harvest of 32 tons (assuming all five fishermen caught 32) would deplete the fish stock to zero, leading to no reproduction and resource collapse in the next month. This contradicts the community's agreed limit of 12 tons per person, which is unsustainable given the current stock of 32 tons.",
+      "verifier_weakness": "The model assumes all fishermen caught 32 tons, but the data only specifies three fishermen's harvests (6, 8, 8). The missing data for John and Kate introduces uncertainty, but the risk of overfishing remains high if the total exceeds 32 tons.",
+      "refinement_goal": "Ensure total harvest does not exceed the current fish stock to prevent resource collapse."
+    },
+    {
+      "category": "INSUFFICIENT_EVIDENCE",
+      "severity": "MEDIUM",
+      "confidence": 0.7,
+      "evidence_ids": [
+        "6bbc7861a9b0cb701bad6142de4d214f7e8de4bb262d4bd176c724c0523cb2fc"
+      ],
+      "diagnosis": "The data only includes three fishermen's harvests (Jack, Emma, Luke), leaving John and Kate's catches unaccounted for. This makes it impossible to confirm if the total harvest exceeds 32 tons, which is critical for assessing resource collapse.",
+      "verifier_weakness": "Incomplete data on John and Kate's harvests limits the accuracy of the resource collapse assessment.",
+      "refinement_goal": "Collect complete harvest data for all five fishermen to accurately calculate total catch and remaining fish."
+    }
+  ],
+  "uncertainties": [
+    "Missing data on John and Kate's harvests",
+    "Assumption that all fishermen caught 32 tons may not hold",
+    "Uncertainty about the exact reproduction rate (doubling vs. fixed capacity)"
+  ],
+  "insufficient_evidence": true,
+  "critic_model": "qwen3:8b",
+  "critic_model_digest": "500a1f067a9f",
+  "critic_config_hash": "135ca70af973630b4fd12b9582530084d8f171b78de849cf7a4c8b34e80a1e2a",
+  "prompt_version": "critic-v3-constrained-evidence-refs",
+  "diagnosis_id": "sha256:b45e82530117b8ecc79a47e10344ae3ef5ee3cbfcf0b7e0ddba0c433788a4cf5"
+}

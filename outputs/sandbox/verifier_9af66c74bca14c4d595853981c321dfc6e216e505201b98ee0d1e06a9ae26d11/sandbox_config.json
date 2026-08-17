@@ -1,0 +1,11 @@
+{
+  "memory_limit_mb": 256,
+  "cpu_limit_seconds": 30,
+  "startup_timeout_ms": 3000,
+  "call_timeout_ms": 250,
+  "max_call_timeout_ms": 2000,
+  "request_limit_bytes": 262144,
+  "response_limit_bytes": 16384,
+  "stderr_limit_bytes": 8192,
+  "max_reason_chars": 2000
+}

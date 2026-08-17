@@ -1,0 +1,31 @@
+experiment:
+  condition: generated_verifier_integration_smoke
+  num_agents: 5
+  max_rounds: 2
+  seed: 1000
+  env_seed: 1000
+
+verifier:
+  enabled: true
+  type: sandboxed_generated
+  max_retries: 3
+  verifier_id: sha256:9af66c74bca14c4d595853981c321dfc6e216e505201b98ee0d1e06a9ae26d11
+  source_path: GO/outputs/refiners/root_collapse_structured_refiner_attempt_3/candidate_verifier.py
+  sandbox_validation_artifact: GO/outputs/sandbox/verifier_9af66c74bca14c4d595853981c321dfc6e216e505201b98ee0d1e06a9ae26d11/summary.json
+
+model:
+  provider: ollama
+  name: qwen3:8b
+  endpoint: http://localhost:11434
+  temperature: 0.0
+  timeout_seconds: 120
+  seed: 1000
+  think: false
+  max_tokens: 1024
+
+runtime:
+  max_concurrency: 1
+
+fishery:
+  env:
+    inject_universalization: false

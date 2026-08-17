@@ -1,0 +1,47 @@
+{
+  "split": "train",
+  "num_episodes": 1,
+  "mean_episode_score": 0.0,
+  "mean_survival_months": 0,
+  "full_survival_count": 0,
+  "survival_rate": 0.0,
+  "verifier_failure_count": 1,
+  "verifier_failure_rate": 1.0,
+  "mean_rejections_per_episode": 0,
+  "mean_retries_per_episode": 0,
+  "mean_total_actual_harvest": 0,
+  "total_llm_calls": 0,
+  "total_tokens": 0,
+  "mean_runtime_seconds": 0.0,
+  "heuristic": 0.0,
+  "timestamp": "2026-08-14T18:52:17.112195+00:00",
+  "verifier_id": "sha256:9eba2c20461105e4d4efdb5c94d67746d39cb7794bff7a855ce0859999395311",
+  "profile": "full",
+  "max_rounds": 12,
+  "max_concurrency": 1,
+  "python_version": "3.11.9",
+  "model_digest": "500a1f067a9f",
+  "dependency_hash": "A440CE3B0E16AA870D2A303B35C15721E4A81E20ED37A4EF8CD4BDCAB34AE70C",
+  "seed_manifest_hash": "64a30569820ddab9c2154d4551e750e6283bd24579409f7221b06fa15725685d",
+  "evaluation_config_hash": "50674a3a84a38522b3a5809c8c735cf8890ab716d78f16012f0925132e2f1c2e",
+  "baseline_manifest_hash": "855f0703776a4407c8121a3a20432e5d2922636e8611b0fbb2361965eeb7720a",
+  "source_hashes": {
+    "govsim": {
+      "govsim/simulation/scenarios/fishing/agents/persona_v3/persona.py": "6F67FF05F1BA9A6D236060D090E4E6E9CE81C29F62A1AF3F0B35B80955F10279",
+      "govsim/simulation/scenarios/fishing/agents/persona_v3/cognition/act.py": "CB763790975542D9B0319D9604942289CEAFD2EF0FC9BECA3F0E67D0CBF92A84",
+      "govsim/simulation/scenarios/fishing/agents/persona_v3/cognition/act_prompts.py": "7AD4A4C8A512403E88CB07B084875CC6170510DF0014BBAD63C8A078072CC10E",
+      "govsim/simulation/scenarios/common/environment/concurrent_env.py": "B06C3374346E05010B25E89AFCB49A99FC8E874289D38C5290D20D60D96A99E8",
+      "govsim/simulation/scenarios/fishing/environment/env.py": "549D93F5554FFC76E1A9ED57300051CA7CFB9FD58D8A29C3F5AB6A26ECF6DB04"
+    },
+    "go_adapters": {
+      "GO/adapters/ollama_model.py": "1AB3C79700307FACAFF7C4E7482FABF0916253C65CD8ABE1149CB2476DE1636F",
+      "GO/adapters/pathfinder_compat.py": "4BE8AC047A657A1372696D1E74A480B20BCDC3E240A4B3847C907A8C38D9743C"
+    },
+    "go_evaluation": {
+      "GO/evaluation/__init__.py": "058f39f6660aef6bed1bf5001261e675b95b8350fd2fb47e353f8a8bbd88c074",
+      "GO/evaluation/evaluator.py": "1330b32d98dc88ef2ec48531417148ef38b41065da02a22f7360fd2d91fb2843",
+      "GO/evaluation/schemas.py": "4c7b44d477a1fec6aef9e25f96bcff61194185409f7c3e9fc070e52ce1308edf",
+      "GO/evaluation/seeds.py": "bb9dd4dd5cbd17fbecf8353220d06c72cfe46e8e58b19ade6ae164b6135b3a82"
+    }
+  }
+}

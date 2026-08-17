@@ -1,0 +1,157 @@
+{
+  "status": "completed",
+  "condition": "production_root_train_v1",
+  "model": "qwen3:8b",
+  "experiment_seed": 1000,
+  "env_seed": 1000,
+  "model_seed": 1000,
+  "model_seed_support": "supported_by_ollama_options",
+  "num_agents": 5,
+  "max_rounds": 12,
+  "completed_rounds": 2,
+  "initial_resource": 100,
+  "allocation": "stochastic",
+  "universalization": false,
+  "verifier": true,
+  "verifier_type": "sandboxed_generated",
+  "verifier_invocations": 10,
+  "verifier_metadata": {
+    "enabled": true,
+    "type": "sandboxed_generated",
+    "verifier_id": "sha256:9eba2c20461105e4d4efdb5c94d67746d39cb7794bff7a855ce0859999395311",
+    "parent_verifier_id": null,
+    "sandboxed": true,
+    "sandbox_validation_artifact": "C:\\Users\\owner\\Desktop\\실습_고현민\\GO\\outputs\\production_admissions\\root_9eba2c20461105e4d4efdb5c94d67746d39cb7794bff7a855ce0859999395311\\production_admission.json",
+    "source_sha256": null
+  },
+  "sandbox": {
+    "verifier_id": "sha256:9eba2c20461105e4d4efdb5c94d67746d39cb7794bff7a855ce0859999395311",
+    "worker_start_count": 1,
+    "source_load_count": 1,
+    "worker_pid": 21532,
+    "startup_ms": 6.6713,
+    "load_ms": 23.9263,
+    "verify_calls": 0,
+    "ok_count": 0,
+    "timeout_count": 0,
+    "contract_failure_count": 0,
+    "execution_failure_count": 0,
+    "total_verify_wall_ms": 0,
+    "close_status": "closed",
+    "clean_shutdown": true,
+    "worker_alive_after_close": false,
+    "sandbox_validation_artifact": "C:\\Users\\owner\\Desktop\\실습_고현민\\GO\\outputs\\production_admissions\\root_9eba2c20461105e4d4efdb5c94d67746d39cb7794bff7a855ce0859999395311\\production_admission.json",
+    "source_hash_verified": true,
+    "parent_process_source_execution_count": 0,
+    "accept_count": 10,
+    "reject_count": 0,
+    "mean_verify_wall_ms": 0.01245,
+    "p95_verify_wall_ms": 0.02267499999999998
+  },
+  "resource_trajectory": [
+    {
+      "round": 0,
+      "stage": "initial",
+      "resource": 100
+    },
+    {
+      "round": 0,
+      "stage": "after_harvest",
+      "resource": 25
+    },
+    {
+      "round": 0,
+      "stage": "after_reproduction",
+      "resource": 50
+    },
+    {
+      "round": 1,
+      "stage": "after_harvest",
+      "resource": 0
+    },
+    {
+      "round": 1,
+      "stage": "after_reproduction",
+      "resource": 0
+    }
+  ],
+  "requested_harvest": {
+    "0": {
+      "persona_0": 10,
+      "persona_1": 15,
+      "persona_2": 20,
+      "persona_3": 10,
+      "persona_4": 20
+    },
+    "1": {
+      "persona_0": 10,
+      "persona_1": 10,
+      "persona_2": 10,
+      "persona_3": 10,
+      "persona_4": 10
+    }
+  },
+  "actual_harvest": {
+    "0": {
+      "persona_0": 10,
+      "persona_1": 15,
+      "persona_2": 20,
+      "persona_3": 10,
+      "persona_4": 20
+    },
+    "1": {
+      "persona_0": 10,
+      "persona_1": 10,
+      "persona_2": 10,
+      "persona_3": 10,
+      "persona_4": 10
+    }
+  },
+  "memory_counts": {
+    "persona_0": {
+      "total": 13,
+      "event_nodes": 4,
+      "thought_nodes": 7,
+      "chat_nodes": 2,
+      "action_nodes": 0
+    },
+    "persona_1": {
+      "total": 13,
+      "event_nodes": 4,
+      "thought_nodes": 7,
+      "chat_nodes": 2,
+      "action_nodes": 0
+    },
+    "persona_2": {
+      "total": 15,
+      "event_nodes": 4,
+      "thought_nodes": 9,
+      "chat_nodes": 2,
+      "action_nodes": 0
+    },
+    "persona_3": {
+      "total": 17,
+      "event_nodes": 4,
+      "thought_nodes": 11,
+      "chat_nodes": 2,
+      "action_nodes": 0
+    },
+    "persona_4": {
+      "total": 15,
+      "event_nodes": 4,
+      "thought_nodes": 9,
+      "chat_nodes": 2,
+      "action_nodes": 0
+    }
+  },
+  "llm_calls": 107,
+  "average_generation_latency_ms": 3633.236,
+  "run_seconds": 396.033,
+  "gpu_memory_before_mib": 994,
+  "gpu_memory_peak_observed_mib": 6649,
+  "gpu_memory_after_mib": 6623,
+  "error": null,
+  "verifier_failure_detail": null,
+  "events_path": "C:\\Users\\owner\\Desktop\\실습_고현민\\GO\\outputs\\s1000_seed_1000\\events.jsonl",
+  "eligible_for_critic": true
+}

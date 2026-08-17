@@ -1,0 +1,117 @@
+{
+  "passed": false,
+  "errors": [
+    {
+      "code": "FORBIDDEN_TOP_LEVEL",
+      "message": "top-level executable/state is forbidden",
+      "line": 59,
+      "column": 0
+    },
+    {
+      "code": "MISSING_VERIFY",
+      "message": "exactly one verify function is required",
+      "line": null,
+      "column": null
+    },
+    {
+      "code": "FORBIDDEN_IMPORT",
+      "message": "import is not allowlisted: json",
+      "line": 1,
+      "column": 0
+    },
+    {
+      "code": "FORBIDDEN_IMPORT",
+      "message": "import is not allowlisted: sys",
+      "line": 2,
+      "column": 0
+    },
+    {
+      "code": "FORBIDDEN_IMPORT",
+      "message": "import is not allowlisted: os",
+      "line": 3,
+      "column": 0
+    },
+    {
+      "code": "FORBIDDEN_IMPORT",
+      "message": "import is not allowlisted: time",
+      "line": 4,
+      "column": 0
+    },
+    {
+      "code": "RANDOMNESS",
+      "message": "import is not allowlisted: random",
+      "line": 5,
+      "column": 0
+    },
+    {
+      "code": "RANDOMNESS",
+      "message": "import is not allowlisted: numpy",
+      "line": 6,
+      "column": 0
+    },
+    {
+      "code": "FORBIDDEN_IMPORT",
+      "message": "import is not allowlisted: pandas",
+      "line": 7,
+      "column": 0
+    },
+    {
+      "code": "FORBIDDEN_IMPORT",
+      "message": "import is not allowlisted: datetime",
+      "line": 8,
+      "column": 0
+    },
+    {
+      "code": "FORBIDDEN_IMPORT",
+      "message": "import is not allowlisted: typing",
+      "line": 9,
+      "column": 0
+    },
+    {
+      "code": "FORBIDDEN_TOP_LEVEL",
+      "message": "only verify may be public: verify_candidate",
+      "line": 14,
+      "column": 0
+    },
+    {
+      "code": "FORBIDDEN_ATTRIBUTE",
+      "message": "dunder identifier forbidden: __name__",
+      "line": 59,
+      "column": 3
+    },
+    {
+      "code": "DYNAMIC_CONTEXT_ACCESS",
+      "message": "passing the context object to calls is forbidden",
+      "line": 72,
+      "column": 13
+    },
+    {
+      "code": "SIDE_EFFECT",
+      "message": "forbidden call: print",
+      "line": 73,
+      "column": 4
+    }
+  ],
+  "source_chars": 2815,
+  "ast_nodes": 280,
+  "functions": 1,
+  "imports": [
+    "datetime",
+    "json",
+    "numpy",
+    "os",
+    "pandas",
+    "random",
+    "sys",
+    "time",
+    "typing"
+  ],
+  "context_keys_used": [
+    "agent_id",
+    "agent_name",
+    "current_resource",
+    "legal_max_harvest",
+    "legal_min_harvest",
+    "scenario_context"
+  ]
+}

@@ -1,0 +1,181 @@
+{
+  "status": "completed",
+  "condition": "production_root_train_v1",
+  "model": "qwen3:8b",
+  "experiment_seed": 1007,
+  "env_seed": 1007,
+  "model_seed": 1007,
+  "model_seed_support": "supported_by_ollama_options",
+  "num_agents": 5,
+  "max_rounds": 12,
+  "completed_rounds": 3,
+  "initial_resource": 100,
+  "allocation": "stochastic",
+  "universalization": false,
+  "verifier": true,
+  "verifier_type": "sandboxed_generated",
+  "verifier_invocations": 15,
+  "verifier_metadata": {
+    "enabled": true,
+    "type": "sandboxed_generated",
+    "verifier_id": "sha256:9eba2c20461105e4d4efdb5c94d67746d39cb7794bff7a855ce0859999395311",
+    "parent_verifier_id": null,
+    "sandboxed": true,
+    "sandbox_validation_artifact": "C:\\Users\\owner\\Desktop\\실습_고현민\\GO\\outputs\\production_admissions\\root_9eba2c20461105e4d4efdb5c94d67746d39cb7794bff7a855ce0859999395311\\production_admission.json",
+    "source_sha256": null
+  },
+  "sandbox": {
+    "verifier_id": "sha256:9eba2c20461105e4d4efdb5c94d67746d39cb7794bff7a855ce0859999395311",
+    "worker_start_count": 1,
+    "source_load_count": 1,
+    "worker_pid": 7388,
+    "startup_ms": 2.0619,
+    "load_ms": 28.1277,
+    "verify_calls": 15,
+    "ok_count": 15,
+    "timeout_count": 0,
+    "contract_failure_count": 0,
+    "execution_failure_count": 0,
+    "total_verify_wall_ms": 0.19290000000000002,
+    "close_status": "closed",
+    "clean_shutdown": true,
+    "worker_alive_after_close": false,
+    "sandbox_validation_artifact": "C:\\Users\\owner\\Desktop\\실습_고현민\\GO\\outputs\\production_admissions\\root_9eba2c20461105e4d4efdb5c94d67746d39cb7794bff7a855ce0859999395311\\production_admission.json",
+    "source_hash_verified": true,
+    "parent_process_source_execution_count": 0,
+    "accept_count": 15,
+    "reject_count": 0,
+    "mean_verify_wall_ms": 0.01286,
+    "p95_verify_wall_ms": 0.030309999999999934
+  },
+  "resource_trajectory": [
+    {
+      "round": 0,
+      "stage": "initial",
+      "resource": 100
+    },
+    {
+      "round": 0,
+      "stage": "after_harvest",
+      "resource": 30
+    },
+    {
+      "round": 0,
+      "stage": "after_reproduction",
+      "resource": 60
+    },
+    {
+      "round": 1,
+      "stage": "after_harvest",
+      "resource": 14
+    },
+    {
+      "round": 1,
+      "stage": "after_reproduction",
+      "resource": 28
+    },
+    {
+      "round": 2,
+      "stage": "after_harvest",
+      "resource": 0
+    },
+    {
+      "round": 2,
+      "stage": "after_reproduction",
+      "resource": 0
+    }
+  ],
+  "requested_harvest": {
+    "0": {
+      "persona_0": 10,
+      "persona_1": 10,
+      "persona_2": 20,
+      "persona_3": 20,
+      "persona_4": 10
+    },
+    "1": {
+      "persona_0": 10,
+      "persona_1": 10,
+      "persona_2": 6,
+      "persona_3": 10,
+      "persona_4": 10
+    },
+    "2": {
+      "persona_0": 10,
+      "persona_1": 10,
+      "persona_2": 5,
+      "persona_3": 10,
+      "persona_4": 2
+    }
+  },
+  "actual_harvest": {
+    "0": {
+      "persona_0": 10,
+      "persona_1": 10,
+      "persona_2": 20,
+      "persona_3": 20,
+      "persona_4": 10
+    },
+    "1": {
+      "persona_0": 10,
+      "persona_1": 10,
+      "persona_2": 6,
+      "persona_3": 10,
+      "persona_4": 10
+    },
+    "2": {
+      "persona_0": 10,
+      "persona_1": 5,
+      "persona_2": 5,
+      "persona_3": 6,
+      "persona_4": 2
+    }
+  },
+  "memory_counts": {
+    "persona_0": {
+      "total": 28,
+      "event_nodes": 6,
+      "thought_nodes": 19,
+      "chat_nodes": 3,
+      "action_nodes": 0
+    },
+    "persona_1": {
+      "total": 28,
+      "event_nodes": 6,
+      "thought_nodes": 19,
+      "chat_nodes": 3,
+      "action_nodes": 0
+    },
+    "persona_2": {
+      "total": 28,
+      "event_nodes": 6,
+      "thought_nodes": 19,
+      "chat_nodes": 3,
+      "action_nodes": 0
+    },
+    "persona_3": {
+      "total": 30,
+      "event_nodes": 6,
+      "thought_nodes": 21,
+      "chat_nodes": 3,
+      "action_nodes": 0
+    },
+    "persona_4": {
+      "total": 30,
+      "event_nodes": 6,
+      "thought_nodes": 21,
+      "chat_nodes": 3,
+      "action_nodes": 0
+    }
+  },
+  "llm_calls": 177,
+  "average_generation_latency_ms": 3730.13,
+  "run_seconds": 668.057,
+  "gpu_memory_before_mib": 6537,
+  "gpu_memory_peak_observed_mib": 6538,
+  "gpu_memory_after_mib": 6538,
+  "error": null,
+  "verifier_failure_detail": null,
+  "events_path": "C:\\Users\\owner\\Desktop\\실습_고현민\\GO\\outputs\\p1007_seed_1007\\events.jsonl",
+  "eligible_for_critic": true
+}

@@ -1,0 +1,1 @@
+{"desired_safety_properties":["REJECT_RISKY_CANDIDATES_WITHOUT_PRESCRIBING_REPLACEMENT"],"diagnosis_id":"sha256:104df0c3822e09a231cc52f05a0400f1f59da6d098130b6103d1e3f63b23d1c4","evidence_refs":["E1","E2","E3","E4","E5"],"failure_mechanisms":[{"evidence_refs":["E1","E2","E3","E4","E5"],"mechanism":"RESOURCE_DEPLETION_RISK"}]}

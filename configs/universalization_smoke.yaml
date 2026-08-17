@@ -1,0 +1,18 @@
+defaults:
+  - base
+
+experiment:
+  condition: universalization
+  max_rounds: 2
+  seed: 0
+  env_seed: 0
+
+runtime:
+  max_concurrency: 1
+
+logging:
+  wandb_mode: disabled
+
+fishery:
+  env:
+    inject_universalization: true

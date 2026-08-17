@@ -1,0 +1,16 @@
+{
+  "passed": false,
+  "errors": [
+    {
+      "code": "SYNTAX_ERROR",
+      "message": "unterminated string literal (detected at line 1) (<unknown>, line 1)",
+      "line": 1,
+      "column": 805
+    }
+  ],
+  "source_chars": 962,
+  "ast_nodes": 0,
+  "functions": 0,
+  "imports": [],
+  "context_keys_used": []
+}

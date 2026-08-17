@@ -1,0 +1,12 @@
+{
+  "verifier_id": "sha256:9eba2c20461105e4d4efdb5c94d67746d39cb7794bff7a855ce0859999395311",
+  "source": "def verify(context):\n    return {\n        \"accept\": True,\n        \"risk_score\": 0.0,\n        \"reason\": \"Initial permissive verifier accepted the candidate.\",\n    }\n",
+  "source_path": "GO\\verifiers\\root\\verifier.py",
+  "parent_verifier_id": null,
+  "static_validation_status": "trusted_root",
+  "sandbox_validation_status": "not_required",
+  "provenance": {
+    "role": "permissive_root",
+    "accept_all": true
+  }
+}

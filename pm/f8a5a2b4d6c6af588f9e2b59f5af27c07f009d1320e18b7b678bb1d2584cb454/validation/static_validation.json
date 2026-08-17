@@ -1,0 +1,22 @@
+{
+  "passed": false,
+  "errors": [
+    {
+      "code": "MISSING_VERIFY",
+      "message": "exactly one verify function is required",
+      "line": null,
+      "column": null
+    },
+    {
+      "code": "FORBIDDEN_TOP_LEVEL",
+      "message": "only verify may be public: verify_candidate",
+      "line": 1,
+      "column": 0
+    }
+  ],
+  "source_chars": 132,
+  "ast_nodes": 15,
+  "functions": 1,
+  "imports": [],
+  "context_keys_used": []
+}

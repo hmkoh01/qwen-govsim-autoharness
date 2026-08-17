@@ -1,0 +1,9 @@
+refiner:
+  model: qwen3:8b
+  endpoint: http://localhost:11434
+  think: true
+  temperature: 0.0
+  seed: 0
+  num_predict: 8192
+  timeout_seconds: 300
+  prompt_version: refiner-v5-context-v2

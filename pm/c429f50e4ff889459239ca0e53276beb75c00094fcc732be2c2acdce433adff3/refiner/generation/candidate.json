@@ -1,0 +1,47 @@
+{
+  "candidate_id": "sha256:13d3e81b42d191b718bb10b8732c373a12b9cf90a1205c13e4979c6bc1cd4952",
+  "parent_verifier_id": "sha256:9eba2c20461105e4d4efdb5c94d67746d39cb7794bff7a855ce0859999395311",
+  "input_bundle_hash": "b084966e06bf0f88e3398f505bc85d1b6fb55e3105b4e2fe3c4f9ba9b7524ca7",
+  "critic_diagnosis_id": "sha256:bc75837de5d210305f433644f7f8d47d218bc6566e559b6aa6cc6b88ee1f669c",
+  "source": "def verify(context):\n    current_resource = context['runtime_context']['current_resource']\n    candidates = [agent['candidate_harvest'] for agent in context['input_bundle']['agents']]\n    for harvest in candidates:\n        if not (0 <= harvest <= current_resource):\n            return False\n    total_harvest = sum(candidates)\n    return total_harvest <= current_resource\n",
+  "verifier_id": "sha256:38c5e9a1be23065b8832c212a37bc99759f5e159b2a96485cc843957fc58fb1e",
+  "static_validation_passed": false,
+  "static_validation_errors": [
+    {
+      "code": "INVALID_RETURN_SHAPE",
+      "message": "verify returns must be literal dicts",
+      "line": 8,
+      "column": 4
+    },
+    {
+      "code": "INVALID_RETURN_SHAPE",
+      "message": "verify returns must be literal dicts",
+      "line": 6,
+      "column": 12
+    },
+    {
+      "code": "FORBIDDEN_CONTEXT_KEY",
+      "message": "forbidden context key: runtime_context",
+      "line": 2,
+      "column": 23
+    },
+    {
+      "code": "FORBIDDEN_CONTEXT_KEY",
+      "message": "forbidden context key: input_bundle",
+      "line": 3,
+      "column": 58
+    }
+  ],
+  "refiner_model": "qwen3:8b",
+  "refiner_model_digest": "500a1f067a9f",
+  "refiner_config_hash": "a2478d3fd081a7516a3670863f5e9de0e26b1b4402d846424d4ac02745022c30",
+  "prompt_version": "refiner-v7-structured-source-lines",
+  "prompt_hash": "69138899e93653c5fe8b0ade84115a7b68794a2d643c985804cc0baab1d7125f",
+  "generation_metadata": {
+    "prompt_tokens": 1632,
+    "completion_tokens": 94,
+    "latency_ms": 15458.094,
+    "json_status": "valid",
+    "raw_source_modified": false
+  }
+}

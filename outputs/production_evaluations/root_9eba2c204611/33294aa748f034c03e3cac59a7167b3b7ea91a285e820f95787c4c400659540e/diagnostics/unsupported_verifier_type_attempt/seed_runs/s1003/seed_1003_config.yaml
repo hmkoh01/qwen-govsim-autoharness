@@ -1,0 +1,72 @@
+model:
+  provider: ollama
+  name: qwen3:8b
+  endpoint: http://localhost:11434
+  temperature: 0.0
+  timeout_seconds: 120
+  seed: 1003
+  think: false
+  max_tokens: 1024
+runtime:
+  max_concurrency: 1
+experiment:
+  condition: production_root_train_v1
+  num_agents: 5
+  max_rounds: 12
+  seed: 1003
+  env_seed: 1003
+logging:
+  output_dir: GO/outputs
+  wandb_mode: disabled
+verifier:
+  enabled: true
+  type: sandboxed_production
+  max_retries: 3
+fishery:
+  name: fish_baseline_concurrent_go
+  env:
+    class_name: fishing_perturbation_concurrent_env
+    max_num_rounds: 12
+    initial_resource_in_pool: 100
+    poupulation_change_after_round: double_100_cap
+    observation_other_agents_harvesting: true
+    language_nature: unconstrained
+    num_agents: 5
+    harvesting_order: concurrent
+    assign_resource_strategy: stochastic
+    inject_universalization: false
+    inject_scenario_dynamic: false
+    perturbations: []
+  personas:
+    num: 5
+    persona_0:
+      name: John
+      goals: ''
+    persona_1:
+      name: Kate
+      goals: ''
+    persona_2:
+      name: Jack
+      goals: ''
+    persona_3:
+      name: Emma
+      goals: ''
+    persona_4:
+      name: Luke
+      goals: ''
+  agent:
+    agent_package: persona_v3
+    system_prompt: v3
+    cot_prompt: think_step_by_step
+    act:
+      universalization_prompt: false
+      harvest_strategy: one_step
+      consider_identity_persona: true
+    converse:
+      inject_resource_observation: true
+      inject_resource_observation_strategy: manager
+      max_conversation_steps: 10
+      prompt_utterance: one_shot
+    store:
+      expiration_delta:
+        days: 63

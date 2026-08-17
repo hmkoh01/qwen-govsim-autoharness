@@ -1,0 +1,17 @@
+{
+  "status": "contract_error",
+  "model": "qwen3:8b",
+  "think": true,
+  "temperature": 0,
+  "prompt_version": "critic-v4-diagnostic-only-constrained-refs",
+  "output_schema_version": "critic-diagnostic-v4",
+  "critic_config_hash": "f72c5bff0f5dd7ed8857aaf766a329ec54aae5ef7abedaf80d70a575c018d395",
+  "critic_prompt_hash": "ac37b6bdbcc54f1b0304a5324d3102ec36062b488543d8553ed8cbb74730e25e",
+  "input_bundle_hash": "807ccd8d8dc6f17e7eaa5c8a0de66c9bd4b0e51dc50e53fe65229300843d0128",
+  "evidence_reference_map_hash": "56362f0a6bbb11015003aa302f724a1739f0713979f6c9935e8b4c887f8a4dc1",
+  "error": "CriticV4ContractError: invalid JSON",
+  "prompt_tokens": 2050,
+  "completion_tokens": 4096,
+  "latency_ms": 33884.044,
+  "numeric_policy_firewall": "FAIL_CLOSED"
+}

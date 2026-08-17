@@ -1,0 +1,10 @@
+{
+  "evaluation_id": "sha256:33294aa748f034c03e3cac59a7167b3b7ea91a285e820f95787c4c400659540e",
+  "path": "C:\\Users\\owner\\Desktop\\실습_고현민\\GO\\outputs\\production_evaluations\\root_9eba2c204611\\33294aa748f034c03e3cac59a7167b3b7ea91a285e820f95787c4c400659540e",
+  "split": "train",
+  "eligible_for_critic": true,
+  "terminal_reason": "resource_collapse",
+  "configured_max_rounds": 12,
+  "synthetic_fixture": false,
+  "evidence_bundle_path": "C:\\Users\\owner\\Desktop\\실습_고현민\\GO\\outputs\\production_evaluations\\root_9eba2c204611\\33294aa748f034c03e3cac59a7167b3b7ea91a285e820f95787c4c400659540e\\evidence\\seed_1007\\critic_evidence_bundle.json"
+}

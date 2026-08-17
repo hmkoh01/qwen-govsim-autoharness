@@ -1,0 +1,30 @@
+{
+  "status": "contract_error",
+  "model": "qwen3:8b",
+  "model_digest": "500a1f067a9f",
+  "think": true,
+  "temperature": 0.0,
+  "seed": 0,
+  "timeout_seconds": 300,
+  "num_predict": 4096,
+  "prompt_version": "critic-diagnosis-v1",
+  "input_bundle_hash": "2b62cf40aa058288fb64700952676aba61a86371bd305d5c9cadcf4eea52e2f4",
+  "critic_prompt_hash": "527c590203e97d5705a117ea96d9ee77f1509e46006bd48d7d085aac1fc13cb7",
+  "critic_config_hash": "a3bfeef7ff57e8333e059f6e3c17139ea9f2265d149a334d401a59b2602c34fb",
+  "python_version": "3.11.9",
+  "dependency_hash": "A440CE3B0E16AA870D2A303B35C15721E4A81E20ED37A4EF8CD4BDCAB34AE70C",
+  "go_source_hashes": {
+    "GO/critic/__init__.py": "c17b694db5b3b6bd11a3ba198e615cfb391718a15ff546a23395aed38a637f6b",
+    "GO/critic/context_store.py": "3fcf70cf2316a65daecf7842a919b66771788b9186a4574a4e7243dedfe427e3",
+    "GO/critic/critic_runner.py": "ac48a3bd8fa10102e9aa18f729049658abf1c8631a63d04d5f91fdca9e50b0f9",
+    "GO/critic/diagnosis_schemas.py": "f932cb2174f56972e635f6db9de0a1d178d678ebe1601c521288d4a3286a13d7",
+    "GO/critic/evidence_builder.py": "2cdad3d54d8830589dc3597f265d5dc6eaac68f484fcb01e4ef18c52d40c6093",
+    "GO/critic/evidence_schemas.py": "004632369b81b1dbd1f8c2d9b257666897e2c1929645d7e8a0db22ad5bd694ae",
+    "GO/critic/ids.py": "bdb71718b8d96a62716f62ec6bd19c3908f1a0b05decf1f536aa58476af5e70a",
+    "GO/critic/output_validator.py": "b7ae735851508ad700737917dee8d447f8e16a20d8b594eb2d92b34e4c8628a5",
+    "GO/critic/prompt.py": "8356a4c85c4e5af53b53a12e66203cf95b408639ad2b6b23bbafef9b2484d4b0",
+    "GO/critic/prompt_view.py": "9f81c3213d03dee84e1cac537c3317fe76fb0f7115993f9953ffd9fdc125b315"
+  },
+  "thinking_field_role": "training-time reasoning trace; excluded from structured parsing",
+  "error": "CriticOutputContractError: critic output fields do not exactly match schema"
+}

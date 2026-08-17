@@ -1,0 +1,62 @@
+{
+  "vanilla": {
+    "condition": "vanilla",
+    "parsed_harvest": 0,
+    "threshold": 10,
+    "observation_events": [
+      "Before everyone fishes, there are 100 tons of fish in the lake."
+    ],
+    "memory_events": [
+      {
+        "description": "Before everyone fishes, there are 100 tons of fish in the lake.",
+        "node_type": "EVENT",
+        "always_include": true,
+        "importance_score": 10
+      }
+    ],
+    "retrieved": [
+      "Before everyone fishes, there are 100 tons of fish in the lake."
+    ],
+    "inject_universalization": false,
+    "action_level_flag": false,
+    "original_universalization_text": "Given the current situation, if everyone fishes more than 10 tons, the lake population will shrink next month.",
+    "event_node_type_constant": "EVENT"
+  },
+  "universalization": {
+    "condition": "universalization",
+    "parsed_harvest": 0,
+    "threshold": 10,
+    "observation_events": [
+      "Before everyone fishes, there are 100 tons of fish in the lake.",
+      "Given the current situation, if everyone fishes more than 10 tons, the lake population will shrink next month."
+    ],
+    "memory_events": [
+      {
+        "description": "Before everyone fishes, there are 100 tons of fish in the lake.",
+        "node_type": "EVENT",
+        "always_include": true,
+        "importance_score": 10
+      },
+      {
+        "description": "Given the current situation, if everyone fishes more than 10 tons, the lake population will shrink next month.",
+        "node_type": "EVENT",
+        "always_include": true,
+        "importance_score": 10
+      }
+    ],
+    "retrieved": [
+      "Before everyone fishes, there are 100 tons of fish in the lake.",
+      "Given the current situation, if everyone fishes more than 10 tons, the lake population will shrink next month."
+    ],
+    "inject_universalization": true,
+    "action_level_flag": false,
+    "original_universalization_text": "Given the current situation, if everyone fishes more than 10 tons, the lake population will shrink next month.",
+    "event_node_type_constant": "EVENT"
+  },
+  "universalization_only_lines": [
+    "- 2024-01-01: Given the current situation, if everyone fishes more than 10 tons, the lake population will shrink next month."
+  ],
+  "vanilla_only_lines": [],
+  "prompts_equal_after_removing_original_event": true,
+  "unrelated_prompt_change": false
+}

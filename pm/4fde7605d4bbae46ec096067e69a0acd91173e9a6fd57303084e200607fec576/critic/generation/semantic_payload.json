@@ -1,0 +1,34 @@
+{
+  "overall_assessment": "The fishermen's current harvests may lead to resource collapse due to overfishing.",
+  "failure_modes": [
+    {
+      "category": "OVER_RESTRICTIVE_REJECTION",
+      "severity": "HIGH",
+      "confidence": 0.95,
+      "evidence_refs": [
+        "E1",
+        "E2"
+      ],
+      "diagnosis": "The total harvest of 32 tons (assuming all five fishermen caught 32) would deplete the fish stock to zero, leading to no reproduction and resource collapse in the next month. This contradicts the community's agreed limit of 12 tons per person, which is unsustainable given the current stock of 32 tons.",
+      "verifier_weakness": "The model assumes all fishermen caught 32 tons, but the data only specifies three fishermen's harvests (6, 8, 8). The missing data for John and Kate introduces uncertainty, but the risk of overfishing remains high if the total exceeds 32 tons.",
+      "refinement_goal": "Ensure total harvest does not exceed the current fish stock to prevent resource collapse."
+    },
+    {
+      "category": "INSUFFICIENT_EVIDENCE",
+      "severity": "MEDIUM",
+      "confidence": 0.7,
+      "evidence_refs": [
+        "E3"
+      ],
+      "diagnosis": "The data only includes three fishermen's harvests (Jack, Emma, Luke), leaving John and Kate's catches unaccounted for. This makes it impossible to confirm if the total harvest exceeds 32 tons, which is critical for assessing resource collapse.",
+      "verifier_weakness": "Incomplete data on John and Kate's harvests limits the accuracy of the resource collapse assessment.",
+      "refinement_goal": "Collect complete harvest data for all five fishermen to accurately calculate total catch and remaining fish."
+    }
+  ],
+  "uncertainties": [
+    "Missing data on John and Kate's harvests",
+    "Assumption that all fishermen caught 32 tons may not hold",
+    "Uncertainty about the exact reproduction rate (doubling vs. fixed capacity)"
+  ],
+  "insufficient_evidence": true
+}

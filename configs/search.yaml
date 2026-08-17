@@ -1,0 +1,6 @@
+search:
+  mode: synthetic_testing_defaults
+  selector: thompson
+  heuristic_weight: 1.0
+  rng_seed: 0
+  # No production synthesis budget is fixed in stage 14.

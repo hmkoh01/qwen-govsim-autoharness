@@ -1,0 +1,10 @@
+defaults:
+  - universalization_smoke
+
+experiment:
+  condition: universalization
+  max_rounds: 1
+
+fishery:
+  env:
+    inject_universalization: true

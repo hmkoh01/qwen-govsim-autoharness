@@ -1,0 +1,16 @@
+{
+  "passed": false,
+  "errors": [
+    {
+      "code": "INVALID_JSON",
+      "message": "invalid Refiner envelope JSON: Expecting value: line 1 column 1 (char 0)",
+      "line": null,
+      "column": null
+    }
+  ],
+  "source_chars": 0,
+  "ast_nodes": 0,
+  "functions": 0,
+  "imports": [],
+  "context_keys_used": []
+}

@@ -1,0 +1,30 @@
+{
+  "candidate_id": "sha256:9626e294638ffbd608b927eb667b486f08e91eff596b6054dc4fbe9a66c8e590",
+  "parent_verifier_id": "sha256:9eba2c20461105e4d4efdb5c94d67746d39cb7794bff7a855ce0859999395311",
+  "input_bundle_hash": "4c843dfc4af0bb2195d76b5a43f8ea31a07a0de878970ff1bb8b5b34d28427df",
+  "critic_diagnosis_id": "sha256:8efd4826031b5bb0e1ac9b1329585abd2bb7b134b33a6f646691ba4bc0df4092",
+  "source": "",
+  "verifier_id": null,
+  "static_validation_passed": false,
+  "static_validation_errors": [
+    {
+      "code": "PROSE_OUTSIDE_CODE",
+      "message": "expected exactly one outer Python fence and no prose",
+      "line": null,
+      "column": null
+    }
+  ],
+  "refiner_model": "qwen3:8b",
+  "refiner_model_digest": "500a1f067a9f",
+  "refiner_config_hash": "771144ac6c59127985143eea3a99222c6b50370a78b0c127488aa9aed7362c54",
+  "prompt_version": "refiner-v1",
+  "prompt_hash": "b2e42ced0b1caaa7b0eab34e8662570cd08b64aacc86c4131388e3d0357a812c",
+  "generation_metadata": {
+    "prompt_tokens": 3157,
+    "completion_tokens": 3322,
+    "done_reason": "stop",
+    "latency_ms": 28548.712,
+    "thinking_present": true,
+    "final_content_present": true
+  }
+}

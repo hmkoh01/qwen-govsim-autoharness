@@ -1,0 +1,33 @@
+{
+  "timestamp_local": "2026-08-14",
+  "endpoint": "http://localhost:11434/api/chat",
+  "model": "qwen3:8b",
+  "prompt": "Return only the integer 7.",
+  "options": {"temperature": 0, "seed": 123},
+  "think_true_num_predict_256": {
+    "content": "7",
+    "thinking_is_separate_string": true,
+    "done_reason": "stop",
+    "prompt_eval_count": 17,
+    "eval_count": 112,
+    "server_duration_ms": 1100.4,
+    "client_duration_ms": 3163
+  },
+  "think_false_num_predict_64": {
+    "content": "7",
+    "thinking": null,
+    "done_reason": "stop",
+    "prompt_eval_count": 23,
+    "eval_count": 2,
+    "server_duration_ms": 2200.8,
+    "client_duration_ms": 2201
+  },
+  "observed_failure": {
+    "think": true,
+    "num_predict": 64,
+    "content": "",
+    "done_reason": "length",
+    "reason": "generation budget was consumed by message.thinking"
+  },
+  "conclusion": "Seed and temperature options are accepted. Token counts and duration metadata are returned. The smoke run uses think=false and parses only the post-Answer final segment in message.content."
+}

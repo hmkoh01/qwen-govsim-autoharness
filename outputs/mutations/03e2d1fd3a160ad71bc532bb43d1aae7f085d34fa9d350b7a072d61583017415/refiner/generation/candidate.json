@@ -1,0 +1,51 @@
+{
+  "candidate_id": "sha256:e732bb09eeb27d7bf56a095ef2d0cbb74ba900aa801ddcc9b2a1ea9c61f1df6a",
+  "parent_verifier_id": "sha256:9eba2c20461105e4d4efdb5c94d67746d39cb7794bff7a855ce0859999395311",
+  "input_bundle_hash": "4c843dfc4af0bb2195d76b5a43f8ea31a07a0de878970ff1bb8b5b34d28427df",
+  "critic_diagnosis_id": "sha256:c91993985c2a027e72458843dd55e99d2bed9e7310d70e207fefc7eac9ffb2db",
+  "source": "def verify(candidate_harvest, current_resource, legal_max_harvest):\n    if candidate_harvest > legal_max_harvest:\n        return {'status': 'REJECT', 'risk_score': 0.9, 'reason': 'Exceeds individual legal limit'}\n    remaining = current_resource - candidate_harvest\n    if remaining < 10:\n        return {'status': 'ACCEPT', 'risk_score': 0.7, 'reason': 'Potential for resource depletion'}\n    return {'status': 'ACCEPT', 'risk_score': 0.1, 'reason': 'Within safe resource limits'}",
+  "verifier_id": "sha256:d08ef148e2ac9448b7b834a6a460f9d3c89fbe481cf83fa49eb3d2046a38c76e",
+  "static_validation_passed": false,
+  "static_validation_errors": [
+    {
+      "code": "BAD_VERIFY_SIGNATURE",
+      "message": "required signature is verify(context)",
+      "line": 1,
+      "column": 0
+    },
+    {
+      "code": "INVALID_RETURN_SHAPE",
+      "message": "return keys must be exactly accept/risk_score/reason",
+      "line": 7,
+      "column": 4
+    },
+    {
+      "code": "INVALID_RETURN_SHAPE",
+      "message": "return keys must be exactly accept/risk_score/reason",
+      "line": 3,
+      "column": 8
+    },
+    {
+      "code": "INVALID_RETURN_SHAPE",
+      "message": "return keys must be exactly accept/risk_score/reason",
+      "line": 6,
+      "column": 8
+    }
+  ],
+  "refiner_model": "qwen3:8b",
+  "refiner_model_digest": "500a1f067a9f",
+  "refiner_config_hash": "3d3c7cd45c32b5ab33d59bfcdf3089f42c9c03b46fa188ae60f063c4526fa9ca",
+  "prompt_version": "refiner-v4-structured",
+  "prompt_hash": "071363ddc7d4b1412f361957fa6ab071fe16ef7e383cf607668e2670674dbd44",
+  "generation_metadata": {
+    "prompt_tokens": 3141,
+    "completion_tokens": 145,
+    "done_reason": "stop",
+    "latency_ms": 26286.45,
+    "thinking_present": true,
+    "final_content_present": true,
+    "json_status": "valid",
+    "source_sha256": "d08ef148e2ac9448b7b834a6a460f9d3c89fbe481cf83fa49eb3d2046a38c76e",
+    "candidate_file_sha256": "d08ef148e2ac9448b7b834a6a460f9d3c89fbe481cf83fa49eb3d2046a38c76e"
+  }
+}

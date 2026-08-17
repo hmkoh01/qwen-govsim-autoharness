@@ -1,0 +1,33 @@
+{
+  "candidate_id": "sha256:babc64ffdce136d28eda6a8de364340df403f876d67a8ec93d19f9d5fa44ebfe",
+  "parent_verifier_id": "sha256:9eba2c20461105e4d4efdb5c94d67746d39cb7794bff7a855ce0859999395311",
+  "input_bundle_hash": "4c843dfc4af0bb2195d76b5a43f8ea31a07a0de878970ff1bb8b5b34d28427df",
+  "critic_diagnosis_id": "sha256:8efd4826031b5bb0e1ac9b1329585abd2bb7b134b33a6f646691ba4bc0df4092",
+  "source": "",
+  "verifier_id": null,
+  "static_validation_passed": false,
+  "static_validation_errors": [
+    {
+      "code": "INVALID_JSON",
+      "message": "invalid Refiner envelope JSON: Expecting value: line 1 column 1 (char 0)",
+      "line": null,
+      "column": null
+    }
+  ],
+  "refiner_model": "qwen3:8b",
+  "refiner_model_digest": "500a1f067a9f",
+  "refiner_config_hash": "3d3c7cd45c32b5ab33d59bfcdf3089f42c9c03b46fa188ae60f063c4526fa9ca",
+  "prompt_version": "refiner-v4-structured",
+  "prompt_hash": "5bdea57c0f61cc89fb44a9aa5741e15bf1cca4092c25f29bde8c822e86d99f20",
+  "generation_metadata": {
+    "prompt_tokens": 3327,
+    "completion_tokens": 8192,
+    "done_reason": "length",
+    "latency_ms": 64622.452,
+    "thinking_present": true,
+    "final_content_present": false,
+    "json_status": "invalid",
+    "source_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "candidate_file_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  }
+}

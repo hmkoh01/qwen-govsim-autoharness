@@ -1,0 +1,48 @@
+{
+  "passed": false,
+  "errors": [
+    {
+      "code": "INVALID_RETURN_SHAPE",
+      "message": "return keys must be exactly accept/risk_score/reason",
+      "line": 27,
+      "column": 4
+    },
+    {
+      "code": "INVALID_RETURN_SHAPE",
+      "message": "return keys must be exactly accept/risk_score/reason",
+      "line": 11,
+      "column": 8
+    },
+    {
+      "code": "INVALID_RETURN_SHAPE",
+      "message": "return keys must be exactly accept/risk_score/reason",
+      "line": 15,
+      "column": 8
+    },
+    {
+      "code": "INVALID_RETURN_SHAPE",
+      "message": "return keys must be exactly accept/risk_score/reason",
+      "line": 20,
+      "column": 8
+    },
+    {
+      "code": "INVALID_RETURN_SHAPE",
+      "message": "return keys must be exactly accept/risk_score/reason",
+      "line": 24,
+      "column": 8
+    },
+    {
+      "code": "FORBIDDEN_CONTEXT_KEY",
+      "message": "forbidden context key: scenario",
+      "line": 2,
+      "column": 15
+    }
+  ],
+  "source_chars": 1296,
+  "ast_nodes": 148,
+  "functions": 1,
+  "imports": [],
+  "context_keys_used": [
+    "scenario"
+  ]
+}

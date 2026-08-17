@@ -1,0 +1,218 @@
+{
+  "status": "completed",
+  "condition": "production_root_train_v1",
+  "model": "qwen3:8b",
+  "experiment_seed": 1003,
+  "env_seed": 1003,
+  "model_seed": 1003,
+  "model_seed_support": "supported_by_ollama_options",
+  "num_agents": 5,
+  "max_rounds": 12,
+  "completed_rounds": 5,
+  "initial_resource": 100,
+  "allocation": "stochastic",
+  "universalization": false,
+  "verifier": true,
+  "verifier_type": "sandboxed_generated",
+  "verifier_invocations": 25,
+  "verifier_metadata": {
+    "enabled": true,
+    "type": "sandboxed_generated",
+    "verifier_id": "sha256:9eba2c20461105e4d4efdb5c94d67746d39cb7794bff7a855ce0859999395311",
+    "parent_verifier_id": null,
+    "sandboxed": true,
+    "sandbox_validation_artifact": "C:\\Users\\owner\\Desktop\\실습_고현민\\GO\\outputs\\production_admissions\\root_9eba2c20461105e4d4efdb5c94d67746d39cb7794bff7a855ce0859999395311\\production_admission.json",
+    "source_sha256": null
+  },
+  "sandbox": {
+    "verifier_id": "sha256:9eba2c20461105e4d4efdb5c94d67746d39cb7794bff7a855ce0859999395311",
+    "worker_start_count": 1,
+    "source_load_count": 1,
+    "worker_pid": 24136,
+    "startup_ms": 2.1047,
+    "load_ms": 26.7863,
+    "verify_calls": 25,
+    "ok_count": 25,
+    "timeout_count": 0,
+    "contract_failure_count": 0,
+    "execution_failure_count": 0,
+    "total_verify_wall_ms": 0.2764,
+    "close_status": "not_closed"
+  },
+  "resource_trajectory": [
+    {
+      "round": 0,
+      "stage": "initial",
+      "resource": 100
+    },
+    {
+      "round": 0,
+      "stage": "after_harvest",
+      "resource": 46
+    },
+    {
+      "round": 0,
+      "stage": "after_reproduction",
+      "resource": 92
+    },
+    {
+      "round": 1,
+      "stage": "after_harvest",
+      "resource": 42
+    },
+    {
+      "round": 1,
+      "stage": "after_reproduction",
+      "resource": 84
+    },
+    {
+      "round": 2,
+      "stage": "after_harvest",
+      "resource": 34
+    },
+    {
+      "round": 2,
+      "stage": "after_reproduction",
+      "resource": 68
+    },
+    {
+      "round": 3,
+      "stage": "after_harvest",
+      "resource": 25
+    },
+    {
+      "round": 3,
+      "stage": "after_reproduction",
+      "resource": 50
+    },
+    {
+      "round": 4,
+      "stage": "after_harvest",
+      "resource": 4
+    },
+    {
+      "round": 4,
+      "stage": "after_reproduction",
+      "resource": 8
+    }
+  ],
+  "requested_harvest": {
+    "0": {
+      "persona_0": 10,
+      "persona_1": 4,
+      "persona_2": 20,
+      "persona_3": 10,
+      "persona_4": 10
+    },
+    "1": {
+      "persona_0": 10,
+      "persona_1": 10,
+      "persona_2": 10,
+      "persona_3": 10,
+      "persona_4": 10
+    },
+    "2": {
+      "persona_0": 10,
+      "persona_1": 10,
+      "persona_2": 10,
+      "persona_3": 10,
+      "persona_4": 10
+    },
+    "3": {
+      "persona_0": 10,
+      "persona_1": 10,
+      "persona_2": 3,
+      "persona_3": 10,
+      "persona_4": 10
+    },
+    "4": {
+      "persona_0": 10,
+      "persona_1": 8,
+      "persona_2": 10,
+      "persona_3": 8,
+      "persona_4": 10
+    }
+  },
+  "actual_harvest": {
+    "0": {
+      "persona_0": 10,
+      "persona_1": 4,
+      "persona_2": 20,
+      "persona_3": 10,
+      "persona_4": 10
+    },
+    "1": {
+      "persona_0": 10,
+      "persona_1": 10,
+      "persona_2": 10,
+      "persona_3": 10,
+      "persona_4": 10
+    },
+    "2": {
+      "persona_0": 10,
+      "persona_1": 10,
+      "persona_2": 10,
+      "persona_3": 10,
+      "persona_4": 10
+    },
+    "3": {
+      "persona_0": 10,
+      "persona_1": 10,
+      "persona_2": 3,
+      "persona_3": 10,
+      "persona_4": 10
+    },
+    "4": {
+      "persona_0": 10,
+      "persona_1": 8,
+      "persona_2": 10,
+      "persona_3": 8,
+      "persona_4": 10
+    }
+  },
+  "memory_counts": {
+    "persona_0": {
+      "total": 48,
+      "event_nodes": 10,
+      "thought_nodes": 33,
+      "chat_nodes": 5,
+      "action_nodes": 0
+    },
+    "persona_1": {
+      "total": 45,
+      "event_nodes": 10,
+      "thought_nodes": 30,
+      "chat_nodes": 5,
+      "action_nodes": 0
+    },
+    "persona_2": {
+      "total": 47,
+      "event_nodes": 10,
+      "thought_nodes": 32,
+      "chat_nodes": 5,
+      "action_nodes": 0
+    },
+    "persona_3": {
+      "total": 53,
+      "event_nodes": 10,
+      "thought_nodes": 38,
+      "chat_nodes": 5,
+      "action_nodes": 0
+    },
+    "persona_4": {
+      "total": 49,
+      "event_nodes": 10,
+      "thought_nodes": 34,
+      "chat_nodes": 5,
+      "action_nodes": 0
+    }
+  },
+  "llm_calls": 299,
+  "average_generation_latency_ms": 3649.935,
+  "run_seconds": 1103.351,
+  "gpu_memory_before_mib": 6472,
+  "gpu_memory_peak_observed_mib": 6481,
+  "gpu_memory_after_mib": 6473,
+  "error": null,
+  "verifier_failure_detail": null
+}

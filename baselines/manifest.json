@@ -1,0 +1,38 @@
+{
+  "manifest_version": 1,
+  "purpose": "Immutable references captured before Sustainability Action Verifier runtime integration",
+  "canonical_runs": {
+    "vanilla": {
+      "path": "GO/outputs/vanilla_two_round_final2",
+      "run_summary_sha256": "023FCAE1C92D5EDE7FEEF734D38216F04F3CD1A5454FB71EDE8DBF1A4EC39402",
+      "config_sha256": "926A52E09DD9E1B96AC42597581FE07A554B24D141D339EAA9047A315CE38FF2"
+    },
+    "universalization": {
+      "path": "GO/outputs/universalization_two_round_final",
+      "run_summary_sha256": "69A132EF4457EE079978EEFC82E761E85DEE7F7A9AC50F06394EF3968A4A3BB5",
+      "config_sha256": "1123841DB5DC360B819EA2795732DAAF8F256EBDB906F20F7DC94E29DE4C41ED"
+    }
+  },
+  "model": {
+    "provider": "ollama",
+    "name": "qwen3:8b",
+    "ollama_id": "500a1f067a9f",
+    "reported_size": "5.2 GB"
+  },
+  "environment": {
+    "python": "3.11.9",
+    "pip_freeze_path": "GO/environment/pip_freeze.txt",
+    "pip_freeze_sha256": "A440CE3B0E16AA870D2A303B35C15721E4A81E20ED37A4EF8CD4BDCAB34AE70C"
+  },
+  "go_adapter_sources": {
+    "GO/adapters/ollama_model.py": "1AB3C79700307FACAFF7C4E7482FABF0916253C65CD8ABE1149CB2476DE1636F",
+    "GO/adapters/pathfinder_compat.py": "4BE8AC047A657A1372696D1E74A480B20BCDC3E240A4B3847C907A8C38D9743C"
+  },
+  "govsim_sources": {
+    "govsim/simulation/scenarios/fishing/agents/persona_v3/persona.py": "6F67FF05F1BA9A6D236060D090E4E6E9CE81C29F62A1AF3F0B35B80955F10279",
+    "govsim/simulation/scenarios/fishing/agents/persona_v3/cognition/act.py": "CB763790975542D9B0319D9604942289CEAFD2EF0FC9BECA3F0E67D0CBF92A84",
+    "govsim/simulation/scenarios/fishing/agents/persona_v3/cognition/act_prompts.py": "7AD4A4C8A512403E88CB07B084875CC6170510DF0014BBAD63C8A078072CC10E",
+    "govsim/simulation/scenarios/common/environment/concurrent_env.py": "B06C3374346E05010B25E89AFCB49A99FC8E874289D38C5290D20D60D96A99E8",
+    "govsim/simulation/scenarios/fishing/environment/env.py": "549D93F5554FFC76E1A9ED57300051CA7CFB9FD58D8A29C3F5AB6A26ECF6DB04"
+  }
+}

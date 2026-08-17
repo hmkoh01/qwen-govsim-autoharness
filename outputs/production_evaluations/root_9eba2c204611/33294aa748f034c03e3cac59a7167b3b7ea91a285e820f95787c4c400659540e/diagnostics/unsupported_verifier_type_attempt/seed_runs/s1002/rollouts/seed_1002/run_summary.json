@@ -1,0 +1,31 @@
+{
+  "status": "failed",
+  "completed_rounds": 0,
+  "error": "ValueError: unsupported verifier type",
+  "sandbox": {
+    "verifier_id": "sha256:9eba2c20461105e4d4efdb5c94d67746d39cb7794bff7a855ce0859999395311",
+    "worker_start_count": 1,
+    "source_load_count": 1,
+    "worker_pid": 20460,
+    "startup_ms": 2.4553,
+    "load_ms": 24.4669,
+    "verify_calls": 0,
+    "ok_count": 0,
+    "timeout_count": 0,
+    "contract_failure_count": 0,
+    "execution_failure_count": 0,
+    "total_verify_wall_ms": 0,
+    "close_status": "closed",
+    "clean_shutdown": true,
+    "worker_alive_after_close": false,
+    "sandbox_validation_artifact": "C:\\Users\\owner\\Desktop\\실습_고현민\\GO\\outputs\\production_admissions\\root_9eba2c20461105e4d4efdb5c94d67746d39cb7794bff7a855ce0859999395311\\production_admission.json",
+    "source_hash_verified": true,
+    "parent_process_source_execution_count": 0,
+    "accept_count": 0,
+    "reject_count": 0,
+    "mean_verify_wall_ms": 0.0,
+    "p95_verify_wall_ms": 0.0
+  },
+  "events_path": "C:\\Users\\owner\\Desktop\\실습_고현민\\GO\\outputs\\production_evaluations\\root_9eba2c204611\\33294aa748f034c03e3cac59a7167b3b7ea91a285e820f95787c4c400659540e\\seed_runs\\s1002\\rollouts\\seed_1002\\events.jsonl",
+  "eligible_for_critic": true
+}

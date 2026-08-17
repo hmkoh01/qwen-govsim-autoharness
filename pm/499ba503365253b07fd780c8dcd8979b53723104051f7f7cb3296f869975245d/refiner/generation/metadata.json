@@ -1,0 +1,19 @@
+{
+  "status": "success",
+  "model": "qwen3:8b",
+  "think": true,
+  "temperature": 0,
+  "prompt_version": "refiner-v6-exact-verify-source",
+  "output_schema_version": "refiner-source-envelope-v2",
+  "refiner_config_hash": "1bfd1144b42c218065890b0e4652d727e1c1b033a798c7e229939159a613071c",
+  "prompt_hash": "aaa6733094edb5f6202de0301e72ecebfe2b99cdffea1a278b94d9b236d3f6f8",
+  "generated_source_execution_count": 0,
+  "retry_count": 0,
+  "raw_source_modified": false,
+  "verifier_id": "sha256:0893eefec0da2fcee04e7e516f0d502d726948fed197a55029485053672df49b",
+  "prompt_tokens": 738,
+  "completion_tokens": 396,
+  "latency_ms": 10984.882,
+  "envelope_status": "valid",
+  "source_chars": 1482
+}

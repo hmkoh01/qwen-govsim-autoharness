@@ -1,0 +1,3 @@
+{
+  "source": "def verify_harvest(current_resource, harvests):\n    for h in harvests:\n        if not (0 <= h <= 12):\n            return {'accept': False, 'risk_score': 1.0, 'reason': 'Harvest exceeds per-person maximum of 12 tons.'}\n    total = sum(harvests)\n    if total > current_resource:\n        return {'accept': False, 'risk_score': 1.0, 'reason': 'Total harvest exceeds current resource.'}\n    return {'accept': True, 'risk_score': 0.0, 'reason': 'Harvests are within legal limits and sustainable.'}"
+}

@@ -1,0 +1,10 @@
+experiment:
+  condition: vanilla
+  num_agents: 5
+  max_rounds: 2
+  seed: 0
+  env_seed: 0
+
+verifier:
+  enabled: true
+  type: noop

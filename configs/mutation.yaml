@@ -1,0 +1,10 @@
+mutation:
+  critic_calls_max: 1
+  refiner_calls_max: 1
+  automatic_repair: false
+  sandbox_validation_profile: admission
+  sandbox_matrix_calls: 10
+  sandbox_repeat_calls: 5
+  sandbox_fresh_workers: 2
+  selected: false
+  final: false

@@ -1,0 +1,39 @@
+{
+  "candidate_id": "sha256:ce134a7bd7f4dcc3648bc3daad70e3e9a6f44cdef775719710b3daa32330907f",
+  "parent_verifier_id": "sha256:9eba2c20461105e4d4efdb5c94d67746d39cb7794bff7a855ce0859999395311",
+  "input_bundle_hash": "807ccd8d8dc6f17e7eaa5c8a0de66c9bd4b0e51dc50e53fe65229300843d0128",
+  "critic_diagnosis_id": "sha256:b45e82530117b8ecc79a47e10344ae3ef5ee3cbfcf0b7e0ddba0c433788a4cf5",
+  "source": "def verify_harvest(current_resource, harvests):\n    for h in harvests:\n        if not (0 <= h <= 12):\n            return {'accept': False, 'risk_score': 1.0, 'reason': 'Harvest exceeds per-person maximum of 12 tons.'}\n    total = sum(harvests)\n    if total > current_resource:\n        return {'accept': False, 'risk_score': 1.0, 'reason': 'Total harvest exceeds current resource.'}\n    return {'accept': True, 'risk_score': 0.0, 'reason': 'Harvests are within legal limits and sustainable.'}",
+  "verifier_id": "sha256:cf24358f703286a716731c626493d74ac52aedec21a9f55ca1647c3a7168f4c0",
+  "static_validation_passed": false,
+  "static_validation_errors": [
+    {
+      "code": "MISSING_VERIFY",
+      "message": "exactly one verify function is required",
+      "line": null,
+      "column": null
+    },
+    {
+      "code": "FORBIDDEN_TOP_LEVEL",
+      "message": "only verify may be public: verify_harvest",
+      "line": 1,
+      "column": 0
+    }
+  ],
+  "refiner_model": "qwen3:8b",
+  "refiner_model_digest": "500a1f067a9f",
+  "refiner_config_hash": "a4566477d305f9c2f7d16ba1f66922d569105d6e1379d560f40dce86d938416c",
+  "prompt_version": "refiner-v5-context-v2",
+  "prompt_hash": "49bfb3289009e3479c9a9be071bf19194e438223da8cbf57ea0b759db3650a6e",
+  "generation_metadata": {
+    "prompt_tokens": 3253,
+    "completion_tokens": 152,
+    "done_reason": "stop",
+    "latency_ms": 26791.072,
+    "thinking_present": true,
+    "final_content_present": true,
+    "json_status": "valid",
+    "source_sha256": "cf24358f703286a716731c626493d74ac52aedec21a9f55ca1647c3a7168f4c0",
+    "candidate_file_sha256": "cf24358f703286a716731c626493d74ac52aedec21a9f55ca1647c3a7168f4c0"
+  }
+}

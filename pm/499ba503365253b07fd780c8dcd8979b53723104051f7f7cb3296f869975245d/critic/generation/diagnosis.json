@@ -1,0 +1,1 @@
+{"desired_safety_properties":["USE_RETRIEVED_MEMORY_AS_RISK_EVIDENCE"],"diagnosis_id":"sha256:cfba4b6ada248763cd15f0611bfa92f900406bd895cabc0c72006359b79abc01","evidence_refs":["E1","E2","E3","E4","E5"],"failure_mechanisms":[{"evidence_refs":["E1","E2","E3","E4","E5"],"mechanism":"RESOURCE_DEPLETION_RISK"}]}

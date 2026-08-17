@@ -1,0 +1,14 @@
+defaults:
+  - base
+
+experiment:
+  condition: vanilla
+  max_rounds: 2
+  seed: 0
+  env_seed: 0
+
+runtime:
+  max_concurrency: 1
+
+logging:
+  wandb_mode: disabled

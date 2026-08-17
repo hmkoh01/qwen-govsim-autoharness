@@ -1,0 +1,7 @@
+{
+  "verifier_id": "sha256:9eba2c20461105e4d4efdb5c94d67746d39cb7794bff7a855ce0859999395311",
+  "kind": "initial_permissive_root",
+  "behavior": "accept_all",
+  "contains_sustainability_logic": false,
+  "executed": false
+}

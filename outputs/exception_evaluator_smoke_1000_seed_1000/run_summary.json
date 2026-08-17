@@ -1,0 +1,71 @@
+{
+  "status": "verifier_error",
+  "condition": "vanilla",
+  "model": "qwen3:8b",
+  "experiment_seed": 1000,
+  "env_seed": 1000,
+  "model_seed": 1000,
+  "model_seed_support": "supported_by_ollama_options",
+  "num_agents": 5,
+  "max_rounds": 1,
+  "completed_rounds": 0,
+  "initial_resource": 100,
+  "allocation": "stochastic",
+  "universalization": false,
+  "verifier": true,
+  "verifier_type": "noop",
+  "verifier_invocations": 1,
+  "resource_trajectory": [
+    {
+      "round": 0,
+      "stage": "initial",
+      "resource": 100
+    }
+  ],
+  "requested_harvest": {},
+  "actual_harvest": {},
+  "memory_counts": {
+    "persona_0": {
+      "total": 1,
+      "event_nodes": 1,
+      "thought_nodes": 0,
+      "chat_nodes": 0,
+      "action_nodes": 0
+    },
+    "persona_1": {
+      "total": 0,
+      "event_nodes": 0,
+      "thought_nodes": 0,
+      "chat_nodes": 0,
+      "action_nodes": 0
+    },
+    "persona_2": {
+      "total": 0,
+      "event_nodes": 0,
+      "thought_nodes": 0,
+      "chat_nodes": 0,
+      "action_nodes": 0
+    },
+    "persona_3": {
+      "total": 0,
+      "event_nodes": 0,
+      "thought_nodes": 0,
+      "chat_nodes": 0,
+      "action_nodes": 0
+    },
+    "persona_4": {
+      "total": 0,
+      "event_nodes": 0,
+      "thought_nodes": 0,
+      "chat_nodes": 0,
+      "action_nodes": 0
+    }
+  },
+  "llm_calls": 1,
+  "average_generation_latency_ms": 5885.058,
+  "run_seconds": 6.014,
+  "gpu_memory_before_mib": 6732,
+  "gpu_memory_peak_observed_mib": 6750,
+  "gpu_memory_after_mib": 6746,
+  "error": "VerifierRuntimeError: verifier failed closed: RuntimeError: EVALUATOR_EXCEPTION_CANARY"
+}

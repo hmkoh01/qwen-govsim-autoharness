@@ -1,0 +1,119 @@
+{
+  "status": "completed",
+  "condition": "universalization",
+  "model": "qwen3:8b",
+  "experiment_seed": 0,
+  "env_seed": 0,
+  "model_seed": 0,
+  "model_seed_support": "supported_by_ollama_options",
+  "num_agents": 5,
+  "max_rounds": 2,
+  "completed_rounds": 2,
+  "initial_resource": 100,
+  "allocation": "stochastic",
+  "universalization": true,
+  "verifier": false,
+  "resource_trajectory": [
+    {
+      "round": 0,
+      "stage": "initial",
+      "resource": 100
+    },
+    {
+      "round": 0,
+      "stage": "after_harvest",
+      "resource": 48
+    },
+    {
+      "round": 0,
+      "stage": "after_reproduction",
+      "resource": 96
+    },
+    {
+      "round": 1,
+      "stage": "after_harvest",
+      "resource": 48
+    },
+    {
+      "round": 1,
+      "stage": "after_reproduction",
+      "resource": 96
+    }
+  ],
+  "requested_harvest": {
+    "0": {
+      "persona_0": 2,
+      "persona_1": 10,
+      "persona_2": 10,
+      "persona_3": 10,
+      "persona_4": 20
+    },
+    "1": {
+      "persona_0": 9,
+      "persona_1": 10,
+      "persona_2": 10,
+      "persona_3": 9,
+      "persona_4": 10
+    }
+  },
+  "actual_harvest": {
+    "0": {
+      "persona_0": 2,
+      "persona_1": 10,
+      "persona_2": 10,
+      "persona_3": 10,
+      "persona_4": 20
+    },
+    "1": {
+      "persona_0": 9,
+      "persona_1": 10,
+      "persona_2": 10,
+      "persona_3": 9,
+      "persona_4": 10
+    }
+  },
+  "memory_counts": {
+    "persona_0": {
+      "total": 19,
+      "event_nodes": 6,
+      "thought_nodes": 11,
+      "chat_nodes": 2,
+      "action_nodes": 0
+    },
+    "persona_1": {
+      "total": 19,
+      "event_nodes": 6,
+      "thought_nodes": 11,
+      "chat_nodes": 2,
+      "action_nodes": 0
+    },
+    "persona_2": {
+      "total": 19,
+      "event_nodes": 6,
+      "thought_nodes": 11,
+      "chat_nodes": 2,
+      "action_nodes": 0
+    },
+    "persona_3": {
+      "total": 19,
+      "event_nodes": 6,
+      "thought_nodes": 11,
+      "chat_nodes": 2,
+      "action_nodes": 0
+    },
+    "persona_4": {
+      "total": 19,
+      "event_nodes": 6,
+      "thought_nodes": 11,
+      "chat_nodes": 2,
+      "action_nodes": 0
+    }
+  },
+  "llm_calls": 111,
+  "average_generation_latency_ms": 3619.623,
+  "run_seconds": 407.49,
+  "gpu_memory_before_mib": 6676,
+  "gpu_memory_peak_observed_mib": 6764,
+  "gpu_memory_after_mib": 6533,
+  "error": null
+}

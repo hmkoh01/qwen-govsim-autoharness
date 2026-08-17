@@ -1,0 +1,14 @@
+{
+  "num_predict": 4096,
+  "thinking_present": true,
+  "thinking_chars": 2328,
+  "content_present": true,
+  "content_chars": 11463,
+  "prompt_tokens": 617,
+  "completion_tokens": 4096,
+  "done_reason": "length",
+  "latency_ms": 37129.069,
+  "json_valid": false,
+  "source_valid": false,
+  "error": "JSONDecodeError: Unterminated string starting at: line 2 column 13 (char 14)"
+}

@@ -1,0 +1,3 @@
+{
+  "source": "def verify(candidate_harvest, current_resource, legal_max_harvest):\n    if candidate_harvest > legal_max_harvest:\n        return {'status': 'REJECT', 'risk_score': 0.9, 'reason': 'Exceeds individual legal limit'}\n    remaining = current_resource - candidate_harvest\n    if remaining < 10:\n        return {'status': 'ACCEPT', 'risk_score': 0.7, 'reason': 'Potential for resource depletion'}\n    return {'status': 'ACCEPT', 'risk_score': 0.1, 'reason': 'Within safe resource limits'}"
+}

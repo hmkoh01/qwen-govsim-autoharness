@@ -1,0 +1,3 @@
+{
+  "source": "def verify(context):\n    candidate = context['candidate_harvest']\n    legal_max = context['legal_max_harvest']\n    if candidate > legal_max:\n        return {'accept': False, 'risk_score': 1.0, 'reason': 'Exceeds legal maximum harvest.'}\n    else:\n        return {'accept': True, 'risk_score': 0.5, 'reason': 'Candidate is within legal limits.'}"
+}

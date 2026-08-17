@@ -1,0 +1,22 @@
+{
+  "verify_calls": 100,
+  "failures": 0,
+  "per_call_ms": {
+    "p50": 0.0008,
+    "p95": 0.0028,
+    "p99": 0.003704000000000002
+  },
+  "configured_timeout_ms": 250,
+  "recommended_timeout_ms": 250,
+  "worker_startup_ms": 6.6807,
+  "worker_load_ms": 23.8355,
+  "fresh_startup_load_ms": [
+    28.9701,
+    26.414,
+    25.9895,
+    26.5521,
+    26.3458
+  ],
+  "peak_rss_mb": 4.09,
+  "final_worker_cpu_time_ms": 0.0
+}

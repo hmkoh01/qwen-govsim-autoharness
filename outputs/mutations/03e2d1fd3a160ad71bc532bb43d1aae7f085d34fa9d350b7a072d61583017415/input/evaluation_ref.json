@@ -1,0 +1,10 @@
+{
+  "evaluation_id": "root_collapse_train1000_synthetic_fixture",
+  "path": "C:\\Users\\owner\\Desktop\\실습_고현민\\GO\\outputs\\critics\\root_collapse_fixture_qwen3_8b_critic_v1",
+  "split": "train",
+  "eligible_for_critic": true,
+  "terminal_reason": "resource_collapse",
+  "configured_max_rounds": 12,
+  "synthetic_fixture": true,
+  "evidence_bundle_path": "C:\\Users\\owner\\Desktop\\실습_고현민\\GO\\outputs\\critics\\root_collapse_fixture_qwen3_8b_critic_v1\\input_bundle.json"
+}

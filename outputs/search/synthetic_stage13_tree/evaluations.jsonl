@@ -1,0 +1,4 @@
+{"evaluation_id":"synthetic-eval-synthetic-root","heuristic":0.2,"mean_survival_months":2.4000000000000004,"node_id":"synthetic-root","num_episodes":10,"sequence":1,"status":"EVALUATED","survival_rate":0.2,"verifier_failure_rate":0.0}
+{"evaluation_id":"synthetic-eval-synthetic-A","heuristic":0.6,"mean_survival_months":7.199999999999999,"node_id":"synthetic-A","num_episodes":10,"sequence":2,"status":"EVALUATED","survival_rate":0.6,"verifier_failure_rate":0.0}
+{"evaluation_id":"synthetic-eval-synthetic-B","heuristic":0.4,"mean_survival_months":4.800000000000001,"node_id":"synthetic-B","num_episodes":10,"sequence":3,"status":"EVALUATED","survival_rate":0.4,"verifier_failure_rate":0.0}
+{"evaluation_id":"synthetic-eval-synthetic-C","heuristic":0.75,"mean_survival_months":9.0,"node_id":"synthetic-C","num_episodes":10,"sequence":4,"status":"EVALUATED","survival_rate":0.75,"verifier_failure_rate":0.0}

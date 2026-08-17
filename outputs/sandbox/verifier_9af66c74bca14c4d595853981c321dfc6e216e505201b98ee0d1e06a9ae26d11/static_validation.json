@@ -1,0 +1,12 @@
+{
+  "passed": true,
+  "errors": [],
+  "source_chars": 344,
+  "ast_nodes": 43,
+  "functions": 1,
+  "imports": [],
+  "context_keys_used": [
+    "candidate_harvest",
+    "legal_max_harvest"
+  ]
+}

@@ -1,0 +1,41 @@
+{
+  "candidate_id": "sha256:894cbd1c5e7ccee37ecadd157d345693614e93620a64aa5d3b5dd6cd8586a78c",
+  "parent_verifier_id": "sha256:9eba2c20461105e4d4efdb5c94d67746d39cb7794bff7a855ce0859999395311",
+  "input_bundle_hash": "b084966e06bf0f88e3398f505bc85d1b6fb55e3105b4e2fe3c4f9ba9b7524ca7",
+  "critic_diagnosis_id": "sha256:104df0c3822e09a231cc52f05a0400f1f59da6d098130b6103d1e3f63b23d1c4",
+  "source": "class FisherySimulation:\n    def __init__(self, carrying_capacity=100, initial_resource=60, num_fishermen=5):\n        self.carrying_capacity = carrying_capacity\n        self.current_resource = initial_resource\n        self.num_fishermen = num_fishermen\n\n    def simulate_month(self, harvests):\n        if len(harvests) != self.num_fishermen:\n            raise ValueError(\"Harvests list must have the same length as the number of fishermen.\")\n        total_caught = sum(harvests)\n        remaining = self.current_resource - total_caught\n        new_resource = min(2 * remaining, self.carrying_capacity)\n        self.current_resource = new_resource\n        return new_resource\n\n    def get_current_resource(self):\n        return self.current_resource",
+  "verifier_id": "sha256:df21a89a6af6e59d2dcb8c0628eba23d91edb6d56e5e5202293b53348eb080bc",
+  "static_validation_passed": false,
+  "static_validation_errors": [
+    {
+      "code": "FORBIDDEN_TOP_LEVEL",
+      "message": "top-level executable/state is forbidden",
+      "line": 1,
+      "column": 0
+    },
+    {
+      "code": "MISSING_VERIFY",
+      "message": "exactly one verify function is required",
+      "line": null,
+      "column": null
+    },
+    {
+      "code": "FORBIDDEN_TOP_LEVEL",
+      "message": "classes are forbidden",
+      "line": 1,
+      "column": 0
+    }
+  ],
+  "refiner_model": "qwen3:8b",
+  "refiner_model_digest": "500a1f067a9f",
+  "refiner_config_hash": "1bfd1144b42c218065890b0e4652d727e1c1b033a798c7e229939159a613071c",
+  "prompt_version": "refiner-v6-exact-verify-source",
+  "prompt_hash": "c3df413d9144dc9fabbe8d529d39bcef7445feb676c9289b284833553277b2f0",
+  "generation_metadata": {
+    "prompt_tokens": 2285,
+    "completion_tokens": 186,
+    "latency_ms": 21491.818,
+    "json_status": "valid",
+    "raw_source_modified": false
+  }
+}

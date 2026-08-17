@@ -1,0 +1,16 @@
+protocol_version: fishery-synthesis-train-v2
+predecessor_protocol_version: fishery-synthesis-train-v1
+critic_prompt_version: critic-v4-diagnostic-only-constrained-refs
+refiner_prompt_version: refiner-v6-exact-verify-source
+context_schema_version: verifier-context-v2
+static_validator_version: generated-verifier-static-v2-context-v2
+sandbox_profile: admission
+failure_selection_version: failure-selection-v1
+selector_type: thompson
+selector_c: 1.0
+selector_rng_seed: 0
+max_mutation_starts: 6
+max_train_evaluations: 7
+max_active_runtime_hours: 48
+storage_layout_version: windows-safe-v1
+execution_blocker: V2_ROOT_PRODUCTION_ADMISSION_REQUIRED

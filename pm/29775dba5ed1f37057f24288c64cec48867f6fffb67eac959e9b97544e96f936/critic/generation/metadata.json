@@ -1,0 +1,17 @@
+{
+  "status": "contract_error",
+  "model": "qwen3:8b",
+  "think": true,
+  "temperature": 0,
+  "prompt_version": "critic-v4-diagnostic-only-constrained-refs",
+  "output_schema_version": "critic-diagnostic-v4",
+  "critic_config_hash": "f72c5bff0f5dd7ed8857aaf766a329ec54aae5ef7abedaf80d70a575c018d395",
+  "critic_prompt_hash": "36e9c2dd2ed12de438b537253bb9fab69d7f8610cc701cc7baa68d28f359fd70",
+  "input_bundle_hash": "1c6948c164ed6c79fb986c4cf33ed8cbe4f726bed581c830a3fe87f7f628ea6e",
+  "evidence_reference_map_hash": "e97fde64f74ed8033f3acd3abb482342238df0428b13873ba6a15e83220c1ab1",
+  "error": "CriticV4ContractError: prescriptive or numeric policy is forbidden",
+  "prompt_tokens": 2660,
+  "completion_tokens": 230,
+  "latency_ms": 24842.526,
+  "numeric_policy_firewall": "FAIL_CLOSED"
+}

@@ -1,0 +1,11 @@
+experiment:
+  condition: vanilla
+  max_rounds: 1
+
+verifier:
+  enabled: true
+  type: noop
+
+fishery:
+  env:
+    max_num_rounds: 1

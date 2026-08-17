@@ -1,0 +1,25 @@
+{
+  "status": "PASS",
+  "timeout_attack": {
+    "status": "TIMEOUT",
+    "parent_survived": true,
+    "worker_terminated": true,
+    "clean_worker_recovery": true
+  },
+  "memory_attack": {
+    "status": "MEMORY_LIMIT",
+    "parent_survived": true
+  },
+  "windows_job": {
+    "enforced": true,
+    "flags": ["KILL_ON_JOB_CLOSE", "PROCESS_MEMORY", "PROCESS_TIME"]
+  },
+  "restricted_imports_allowed": ["math", "re", "statistics"],
+  "restricted_imports_blocked_tested": ["os", "socket", "subprocess"],
+  "dangerous_builtins_blocked_tested": ["open", "eval", "exec", "globals"],
+  "protocol_corruption_fail_closed": true,
+  "worker_crash_parent_survived": true,
+  "worker_crash_recovery": true,
+  "cpu_hard_limit_direct_termination_tested": false,
+  "cpu_hard_limit_note": "Windows Job Object process-time limit configuration succeeded; wall timeout terminated the busy-loop fixture first."
+}

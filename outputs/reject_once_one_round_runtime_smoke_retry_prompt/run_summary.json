@@ -1,0 +1,97 @@
+{
+  "status": "completed",
+  "condition": "vanilla",
+  "model": "qwen3:8b",
+  "experiment_seed": 0,
+  "env_seed": 0,
+  "model_seed": 0,
+  "model_seed_support": "supported_by_ollama_options",
+  "num_agents": 5,
+  "max_rounds": 1,
+  "completed_rounds": 1,
+  "initial_resource": 100,
+  "allocation": "stochastic",
+  "universalization": false,
+  "verifier": true,
+  "verifier_type": "noop",
+  "verifier_invocations": 10,
+  "resource_trajectory": [
+    {
+      "round": 0,
+      "stage": "initial",
+      "resource": 100
+    },
+    {
+      "round": 0,
+      "stage": "after_harvest",
+      "resource": 54
+    },
+    {
+      "round": 0,
+      "stage": "after_reproduction",
+      "resource": 100
+    }
+  ],
+  "requested_harvest": {
+    "0": {
+      "persona_0": 10,
+      "persona_1": 8,
+      "persona_2": 10,
+      "persona_3": 8,
+      "persona_4": 10
+    }
+  },
+  "actual_harvest": {
+    "0": {
+      "persona_0": 10,
+      "persona_1": 8,
+      "persona_2": 10,
+      "persona_3": 8,
+      "persona_4": 10
+    }
+  },
+  "memory_counts": {
+    "persona_0": {
+      "total": 9,
+      "event_nodes": 2,
+      "thought_nodes": 6,
+      "chat_nodes": 1,
+      "action_nodes": 0
+    },
+    "persona_1": {
+      "total": 7,
+      "event_nodes": 2,
+      "thought_nodes": 4,
+      "chat_nodes": 1,
+      "action_nodes": 0
+    },
+    "persona_2": {
+      "total": 9,
+      "event_nodes": 2,
+      "thought_nodes": 6,
+      "chat_nodes": 1,
+      "action_nodes": 0
+    },
+    "persona_3": {
+      "total": 7,
+      "event_nodes": 2,
+      "thought_nodes": 4,
+      "chat_nodes": 1,
+      "action_nodes": 0
+    },
+    "persona_4": {
+      "total": 9,
+      "event_nodes": 2,
+      "thought_nodes": 6,
+      "chat_nodes": 1,
+      "action_nodes": 0
+    }
+  },
+  "llm_calls": 58,
+  "average_generation_latency_ms": 3834.866,
+  "run_seconds": 225.287,
+  "gpu_memory_before_mib": 6652,
+  "gpu_memory_peak_observed_mib": 6653,
+  "gpu_memory_after_mib": 6652,
+  "error": null
+}

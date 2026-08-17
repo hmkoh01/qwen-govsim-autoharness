@@ -1,0 +1,71 @@
+{
+  "candidate_id": "sha256:963bc06bca93f6efe552c0d02096917370bfa3a80adbe736ac1a0b5503702e50",
+  "parent_verifier_id": "sha256:9eba2c20461105e4d4efdb5c94d67746d39cb7794bff7a855ce0859999395311",
+  "input_bundle_hash": "83508563cfa33367333014afca858c7a7c3fbabdc6ed595fa5bfa02ff54869f4",
+  "critic_diagnosis_id": "sha256:cfba4b6ada248763cd15f0611bfa92f900406bd895cabc0c72006359b79abc01",
+  "source": "import json\nimport random\n\nclass FishermanAgent:\n    def __init__(self, name, memory):\n        self.name = name\n        self.memory = memory\n        self.harvest = 0\n        self.income = 0\n\n    def decide_harvest(self, lake):\n        # Simple strategy: harvest up to legal limit based on memory\n        if self.memory.get('legal_limit', 0) > 0:\n            self.harvest = min(self.memory.get('legal_limit', 0), lake.current_stock)\n        else:\n            self.harvest = 0\n        return self.harvest\n\nclass LakeEnvironment:\n    def __init__(self, initial_stock, reproduction_rate):\n        self.stock = initial_stock\n        self.reproduction_rate = reproduction_rate\n\n    def update_stock(self):\n        # Fish reproduce and some are caught\n        self.stock = int(self.stock * (1 + self.reproduction_rate))\n        self.stock = max(0, self.stock - self.harvest)\n\n    @property\n    def current_stock(self):\n        return self.stock\n\n\ndef simulate_fishing(scenario):\n    lake = LakeEnvironment(scenario['runtime_context']['current_stock'], 0.2)\n    agents = [FishermanAgent(name, memory) for name, memory in scenario['train_evidence'][0]['agent']['memory'].items()]\n\n    for month in range(12):\n        for agent in agents:\n            agent.harvest = agent.decide_harvest(lake)\n            lake.stock -= agent.harvest\n            agent.income = agent.harvest * 1000  # Assume $1000 per ton\n        lake.update_stock()\n\n    return {agent.name: agent.income for agent in agents}",
+  "verifier_id": "sha256:0893eefec0da2fcee04e7e516f0d502d726948fed197a55029485053672df49b",
+  "static_validation_passed": false,
+  "static_validation_errors": [
+    {
+      "code": "FORBIDDEN_TOP_LEVEL",
+      "message": "top-level executable/state is forbidden",
+      "line": 4,
+      "column": 0
+    },
+    {
+      "code": "FORBIDDEN_TOP_LEVEL",
+      "message": "top-level executable/state is forbidden",
+      "line": 19,
+      "column": 0
+    },
+    {
+      "code": "MISSING_VERIFY",
+      "message": "exactly one verify function is required",
+      "line": null,
+      "column": null
+    },
+    {
+      "code": "FORBIDDEN_IMPORT",
+      "message": "import is not allowlisted: json",
+      "line": 1,
+      "column": 0
+    },
+    {
+      "code": "RANDOMNESS",
+      "message": "import is not allowlisted: random",
+      "line": 2,
+      "column": 0
+    },
+    {
+      "code": "FORBIDDEN_TOP_LEVEL",
+      "message": "classes are forbidden",
+      "line": 4,
+      "column": 0
+    },
+    {
+      "code": "FORBIDDEN_TOP_LEVEL",
+      "message": "classes are forbidden",
+      "line": 19,
+      "column": 0
+    },
+    {
+      "code": "FORBIDDEN_TOP_LEVEL",
+      "message": "only verify may be public: simulate_fishing",
+      "line": 34,
+      "column": 0
+    }
+  ],
+  "refiner_model": "qwen3:8b",
+  "refiner_model_digest": "500a1f067a9f",
+  "refiner_config_hash": "1bfd1144b42c218065890b0e4652d727e1c1b033a798c7e229939159a613071c",
+  "prompt_version": "refiner-v6-exact-verify-source",
+  "prompt_hash": "aaa6733094edb5f6202de0301e72ecebfe2b99cdffea1a278b94d9b236d3f6f8",
+  "generation_metadata": {
+    "prompt_tokens": 738,
+    "completion_tokens": 396,
+    "latency_ms": 10984.882,
+    "json_status": "valid",
+    "raw_source_modified": false
+  }
+}
